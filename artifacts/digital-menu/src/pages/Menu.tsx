@@ -10,8 +10,8 @@ import { useFavorites } from "@/hooks/useFavorites";
 
 const items = menuData as MenuItem[];
 
-const FOOD_CATEGORIES = ["Appetizers", "Salads", "Soups", "Ceviches", "Entrees", "Desserts", "Coffee", "Tea"];
-const DRINKS_CATEGORIES = ["Drinks"];
+const FOOD_CATEGORIES = ["Appetizers", "Salads", "Soups", "Ceviches", "Entrees", "To Share", "Desserts"];
+const DRINKS_CATEGORIES = ["Drinks", "Coffee", "Tea"];
 
 export default function MenuPage() {
   const [activeSection, setActiveSection] = useState<Section>("Food");
@@ -68,7 +68,12 @@ export default function MenuPage() {
     }
 
     if (activeSection === "Drinks") {
-      return filteredItems.length > 0 ? { Drinks: filteredItems } : {};
+      const groups: Record<string, MenuItem[]> = {};
+      for (const cat of DRINKS_CATEGORIES) {
+        const catItems = filteredItems.filter((i) => i.category === cat);
+        if (catItems.length > 0) groups[cat] = catItems;
+      }
+      return groups;
     }
 
     // Food section
@@ -133,7 +138,7 @@ export default function MenuPage() {
         )}
 
         {/* Section heading for Drinks */}
-        {activeSection === "Drinks" && filteredItems.length > 0 && (
+        {activeSection === "Drinks" && filteredItems.length > 0 && Object.keys(groupedItems).length === 1 && (
           <div className="flex items-center gap-2 px-4 mt-5 mb-1">
             <Wine className="w-4 h-4 text-primary" />
             <h2 className="font-serif font-bold text-xl text-foreground">Cocktails & Beverages</h2>
@@ -145,8 +150,8 @@ export default function MenuPage() {
         {Object.entries(groupedItems).map(([category, catItems]) => {
           const showHeading =
             activeSection === "Favorites" ||
-            (activeSection === "Food" && activeFoodCategory === "All") ||
-            (activeSection === "Drinks" && Object.keys(groupedItems).length > 1);
+            activeSection === "Drinks" ||
+            (activeSection === "Food" && activeFoodCategory === "All");
 
           return (
             <section

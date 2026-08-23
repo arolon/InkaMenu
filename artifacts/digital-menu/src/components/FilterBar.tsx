@@ -1,8 +1,8 @@
-import { Leaf, Wheat, Nut, Flame, UtensilsCrossed, Coffee, IceCream, ChefHat, Heart, Fish, Sprout, Wine, Soup, Salad, LayoutGrid } from "lucide-react";
+import { Leaf, Wheat, Nut, UtensilsCrossed, IceCream, ChefHat, Heart, Fish, Sprout, Wine, Soup, Salad, LayoutGrid, Users } from "lucide-react";
 
 export type Section = "Food" | "Drinks" | "Favorites";
-export type FoodCategory = "All" | "Appetizers" | "Salads" | "Soups" | "Ceviches" | "Entrees" | "Desserts" | "Coffee" | "Tea";
-export type DietaryTag = "Gluten-Free" | "Vegetarian" | "Vegan" | "Nut-Free" | "Spicy" | "Seafood" | "Alcoholic";
+export type FoodCategory = "All" | "Appetizers" | "Salads" | "Soups" | "Ceviches" | "Entrees" | "To Share" | "Desserts";
+export type DietaryTag = "Gluten-Free" | "Vegetarian" | "Vegan" | "Nut-Free" | "Seafood" | "Alcoholic";
 
 interface FilterBarProps {
   activeSection: Section;
@@ -20,9 +20,8 @@ const FOOD_CATEGORIES: { label: FoodCategory; icon: React.ReactNode }[] = [
   { label: "Soups", icon: <Soup className="w-3.5 h-3.5" /> },
   { label: "Ceviches", icon: <Fish className="w-3.5 h-3.5" /> },
   { label: "Entrees", icon: <UtensilsCrossed className="w-3.5 h-3.5" /> },
+  { label: "To Share", icon: <Users className="w-3.5 h-3.5" /> },
   { label: "Desserts", icon: <IceCream className="w-3.5 h-3.5" /> },
-  { label: "Coffee", icon: <Coffee className="w-3.5 h-3.5" /> },
-  { label: "Tea", icon: <Leaf className="w-3.5 h-3.5" /> },
 ];
 
 const TAGS: { label: DietaryTag; icon: React.ReactNode; activeClass: string }[] = [
@@ -30,7 +29,6 @@ const TAGS: { label: DietaryTag; icon: React.ReactNode; activeClass: string }[] 
   { label: "Vegetarian", icon: <Leaf className="w-3 h-3" />, activeClass: "bg-green-600 text-white border-green-600" },
   { label: "Vegan", icon: <Sprout className="w-3 h-3" />, activeClass: "bg-lime-600 text-white border-lime-600" },
   { label: "Nut-Free", icon: <Nut className="w-3 h-3" />, activeClass: "bg-amber-600 text-white border-amber-600" },
-  { label: "Spicy", icon: <Flame className="w-3 h-3" />, activeClass: "bg-red-600 text-white border-red-600" },
   { label: "Seafood", icon: <Fish className="w-3 h-3" />, activeClass: "bg-blue-600 text-white border-blue-600" },
   { label: "Alcoholic", icon: <Wine className="w-3 h-3" />, activeClass: "bg-purple-600 text-white border-purple-600" },
 ];
