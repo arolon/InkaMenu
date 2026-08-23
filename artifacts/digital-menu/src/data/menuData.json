@@ -1,19 +1,19 @@
 [
     {
-        "id":  1,
-        "title":  "Choros a la Chalaca",
-        "price":  18,
-        "description":  "Six New Zealand mussels topped with a bright chalaca-style mix.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0279df9e-47cd-499c-807e-b1783baef845/ElIncaPeruvianCuisine_ChorosALaChalaca.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 1,
+        "title": "Choros a la Chalaca",
+        "price": 18,
+        "description": "Six New Zealand mussels topped with a bright chalaca-style mix.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0279df9e-47cd-499c-807e-b1783baef845/ElIncaPeruvianCuisine_ChorosALaChalaca.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "New Zealand mussels",
             "Red onions",
             "Tomatoes",
@@ -22,133 +22,131 @@
             "Aji amarillo",
             "Lime juice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  2,
-        "title":  "Papa a la Huancaina",
-        "price":  12,
-        "description":  "Boiled russet potatoes served with traditional huancaina cream.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3e8d274a-de1b-4489-96e1-9a6d24452c15/ElIncaPeruvianCuisine_PapaALaHuancaina.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 2,
+        "title": "Papa a la Huancaina",
+        "price": 12,
+        "description": "Boiled russet potatoes served with traditional huancaina cream.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3e8d274a-de1b-4489-96e1-9a6d24452c15/ElIncaPeruvianCuisine_PapaALaHuancaina.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Vegetarian"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Russet potatoes",
             "Egg",
             "Botija olive",
             "Huancaina cream"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  3,
-        "title":  "Yuca a la Huancaina",
-        "price":  12,
-        "description":  "Fried cassava with huancaina cream.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/28436475-6317-4121-9758-081e3f08f62a/ElIncaPeruvianCuisine_YucaALaHuancaina.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 3,
+        "title": "Yuca a la Huancaina",
+        "price": 12,
+        "description": "Fried cassava with huancaina cream.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/28436475-6317-4121-9758-081e3f08f62a/ElIncaPeruvianCuisine_YucaALaHuancaina.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Vegetarian"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Cassava",
             "Huancaina cream"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  4,
-        "title":  "Anticuchos",
-        "price":  20,
-        "description":  "Grilled veal hearts marinated in aji panca sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/11441957-9810-4d02-bfa1-df68cc4c0972/ElIncaPeruvianCuisine_Anticuchos.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 4,
+        "title": "Anticuchos",
+        "price": 20,
+        "description": "Grilled veal hearts marinated in aji panca sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/11441957-9810-4d02-bfa1-df68cc4c0972/ElIncaPeruvianCuisine_Anticuchos.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Veal hearts",
             "Aji panca sauce",
             "Golden potatoes",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  5,
-        "title":  "Chicharron de Cerdo",
-        "price":  16,
-        "description":  "Fried pork belly served with classic sides.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3623bbac-abcf-424e-939d-ea3b96624e28/ElIncaPeruvianCuisine_ChicharronDeCerdo.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 5,
+        "title": "Chicharron de Cerdo",
+        "price": 16,
+        "description": "Fried pork belly served with classic sides.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3623bbac-abcf-424e-939d-ea3b96624e28/ElIncaPeruvianCuisine_ChicharronDeCerdo.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pork belly",
             "Fried cassava",
             "Criolla salad",
             "Aji panca cream"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  6,
-        "title":  "Calamar",
-        "price":  18,
-        "description":  "Crispy squid rings with tartar sauce and criolla salad.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f84d1897-bdfa-4def-afb6-49dc987c1422/ElIncaPeruvianCuisine_Calamari.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 6,
+        "title": "Calamar",
+        "price": 18,
+        "description": "Crispy squid rings with tartar sauce and criolla salad.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f84d1897-bdfa-4def-afb6-49dc987c1422/ElIncaPeruvianCuisine_Calamari.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Squid",
             "Cassava",
             "Tartar sauce",
             "Criolla salad"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  7,
-        "title":  "Pulpo a la Parrilla",
-        "price":  26,
-        "description":  "Spanish-style grilled octopus with sauces and seasonal accompaniments.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f8fa0c04-1f5c-4db0-b0c7-2ea9e32817dc/ElIncaPeruvianCuisine_PulpoALaParrilla.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 7,
+        "title": "Pulpo a la Parrilla",
+        "price": 26,
+        "description": "Spanish-style grilled octopus with sauces and seasonal accompaniments.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f8fa0c04-1f5c-4db0-b0c7-2ea9e32817dc/ElIncaPeruvianCuisine_PulpoALaParrilla.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Octopus",
             "Aji panca",
             "Chimichurri",
@@ -158,24 +156,24 @@
             "Choclo",
             "Radish"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  8,
-        "title":  "Quatro Causas",
-        "price":  20,
-        "description":  "Yukon gold mashed potato causa prepared with multiple toppings.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cef84bd9-2a3b-4764-8ea1-f3d146728db4/ElIncaPeruvianCuisine_Unknown.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 8,
+        "title": "Quatro Causas",
+        "price": 20,
+        "description": "Yukon gold mashed potato causa prepared with multiple toppings.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cef84bd9-2a3b-4764-8ea1-f3d146728db4/ElIncaPeruvianCuisine_Unknown.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Yukon gold potato",
             "Lime juice",
             "Aji amarillo",
@@ -184,92 +182,86 @@
             "Tuna",
             "Octopus"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  9,
-        "title":  "Tamal",
-        "price":  14,
-        "description":  "Corn dough tamal served with criolla salad.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/8e8c8217-0521-44eb-ba5e-05b8f040d7e5/ElIncaPeruvianCuisine_TamalDePolloOChancho.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 9,
+        "title": "Tamal",
+        "price": 14,
+        "description": "Corn dough tamal served with criolla salad.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/8e8c8217-0521-44eb-ba5e-05b8f040d7e5/ElIncaPeruvianCuisine_TamalDePolloOChancho.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Corn dough",
             "Chicken or pork",
             "Botija olive",
             "Criolla salad"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  10,
-        "title":  "Causa Acevichada",
-        "price":  22,
-        "description":  "Causa with avocado and fish ceviche.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/690b71d4-91f5-4f68-9de4-7e6940826783/ElIncaPeruvianCuisine_CausaAcevichada.jpg",
-        "category":  "Appetizers",
-        "tags":  [
+        "id": 10,
+        "title": "Causa Acevichada",
+        "price": 22,
+        "description": "Causa with avocado and fish ceviche.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/690b71d4-91f5-4f68-9de4-7e6940826783/ElIncaPeruvianCuisine_CausaAcevichada.jpg",
+        "category": "Appetizers",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Causa",
             "Avocado",
             "Ceviche de pescado"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  11,
-        "title":  "Piqueo Criollo",
-        "price":  32,
-        "description":  "A mixed platter of classic Peruvian appetizers.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/5476623a-b050-4770-8252-c19978fd6498/ElIncaPeruvianCuisine_PiqueoCriollo.jpg",
-        "category":  "Appetizers",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 11,
+        "title": "Piqueo Criollo",
+        "price": 32,
+        "description": "A mixed platter of classic Peruvian appetizers.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/5476623a-b050-4770-8252-c19978fd6498/ElIncaPeruvianCuisine_PiqueoCriollo.jpg",
+        "category": "Appetizers",
+        "tags": [],
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Anticucho",
             "Yuca con ocopa",
             "Papa a la huancaina",
             "Tamalito de pollo",
             "Causa de pollo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  12,
-        "title":  "Ensalada El Inka",
-        "price":  null,
-        "description":  "Fresh salad with avocado dressing. Small $12 / Large $16. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22. Gluten-free for large size only.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/13fd52e9-078b-4d22-9fe1-996369a98ed0/ElIncaPeruvianCuisine_EnsaladaInka.jpg",
-        "category":  "Salads",
-        "tags":  [
+        "id": 12,
+        "title": "Ensalada El Inka",
+        "price": null,
+        "description": "Fresh salad with avocado dressing. Small $12 / Large $16. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22. Gluten-free for large size only.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/13fd52e9-078b-4d22-9fe1-996369a98ed0/ElIncaPeruvianCuisine_EnsaladaInka.jpg",
+        "category": "Salads",
+        "tags": [
             "Vegan",
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Avocado",
             "Spring mix",
             "Roma tomatoes",
@@ -278,25 +270,23 @@
             "Hemp seeds",
             "Avocado dressing"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  13,
-        "title":  "Quinoa (Salad)",
-        "price":  14,
-        "description":  "Organic quinoa salad with black beans, herbs, and citrus. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f507f670-647d-47da-b81d-d8e91ecff855/ElIncaPeruvianCuisine_EnsaladaDeQuinoa.jpg",
-        "category":  "Salads",
-        "tags":  [
+        "id": 13,
+        "title": "Quinoa (Salad)",
+        "price": 14,
+        "description": "Organic quinoa salad with black beans, herbs, and citrus. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f507f670-647d-47da-b81d-d8e91ecff855/ElIncaPeruvianCuisine_EnsaladaDeQuinoa.jpg",
+        "category": "Salads",
+        "tags": [
             "Vegan",
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Organic quinoa",
             "Black beans",
             "Cilantro",
@@ -307,28 +297,28 @@
             "Lime juice",
             "Aji amarillo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  {
-            "icon":  "star",
-            "text":  "House Favorite"
+        "isWeekendSpecial": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "House Favorite"
         }
     },
     {
-        "id":  14,
-        "title":  "Solterito",
-        "price":  14,
-        "description":  "Andean-style salad with choclo, queso fresco, and botija olives. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/efc17117-eab9-4884-a0aa-725c6ef3b2b8/ElIncaPeruvianCuisine_Solterito.jpg",
-        "category":  "Salads",
-        "tags":  [
+        "id": 14,
+        "title": "Solterito",
+        "price": 14,
+        "description": "Andean-style salad with choclo, queso fresco, and botija olives. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/efc17117-eab9-4884-a0aa-725c6ef3b2b8/ElIncaPeruvianCuisine_Solterito.jpg",
+        "category": "Salads",
+        "tags": [
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Choclo",
             "Edamame",
             "Queso fresco",
@@ -337,25 +327,25 @@
             "Botija olives",
             "Aji amarillo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  15,
-        "title":  "Palta Rellena",
-        "price":  16,
-        "description":  "Whole stuffed avocado with vegetables and mayo. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/50bd30b9-9efd-4dec-b78c-00c2e2500e92/ElIncaPeruvianCuisine_CevicheElInka.jpg",
-        "category":  "Salads",
-        "tags":  [
+        "id": 15,
+        "title": "Palta Rellena",
+        "price": 16,
+        "description": "Whole stuffed avocado with vegetables and mayo. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/50bd30b9-9efd-4dec-b78c-00c2e2500e92/ElIncaPeruvianCuisine_CevicheElInka.jpg",
+        "category": "Salads",
+        "tags": [
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Avocado",
             "Carrots",
             "Peas",
@@ -363,23 +353,21 @@
             "Choclo",
             "Mayonnaise"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  16,
-        "title":  "Pollo (Soup)",
-        "price":  null,
-        "description":  "Chicken broth with noodles and vegetables. Small $8 / Medium $12 / Large $18.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/df3de3f9-41ab-4faf-be4c-2148498c1933/ElIncaPeruvianCuisine_SopaDePollo.jpg",
-        "category":  "Soups",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 16,
+        "title": "Pollo (Soup)",
+        "price": null,
+        "description": "Chicken broth with noodles and vegetables. Small $8 / Medium $12 / Large $18.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/df3de3f9-41ab-4faf-be4c-2148498c1933/ElIncaPeruvianCuisine_SopaDePollo.jpg",
+        "category": "Soups",
+        "tags": [],
+        "allergyWarnings": [
             "Gluten"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Chicken broth",
             "Chicken thighs",
             "Noodles",
@@ -387,48 +375,46 @@
             "Potatoes",
             "Celery"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  17,
-        "title":  "Aguadito de Pollo",
-        "price":  null,
-        "description":  "Cilantro broth with chicken, rice, and vegetables. Small $9 / Medium $13 / Large $21.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0c8a6835-3f1f-4b1f-b8fc-832c62e6358a/ElIncaPeruvianCuisine_AguaditoDePollo.jpg",
-        "category":  "Soups",
-        "tags":  [
+        "id": 17,
+        "title": "Aguadito de Pollo",
+        "price": null,
+        "description": "Cilantro broth with chicken, rice, and vegetables. Small $9 / Medium $13 / Large $21.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0c8a6835-3f1f-4b1f-b8fc-832c62e6358a/ElIncaPeruvianCuisine_AguaditoDePollo.jpg",
+        "category": "Soups",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Cilantro broth",
             "Chicken thighs",
             "Rice",
             "Carrots",
             "Green peas"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  18,
-        "title":  "Parihuela",
-        "price":  null,
-        "description":  "Tomato and red pepper seafood broth with aji panca. Small $14 / Medium $20 / Large $28.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be7ae04c-58fe-4a65-b2ee-c2c3a7f92ba5/ElIncaPeruvianCuisine_Parihuela.jpg",
-        "category":  "Soups",
-        "tags":  [
+        "id": 18,
+        "title": "Parihuela",
+        "price": null,
+        "description": "Tomato and red pepper seafood broth with aji panca. Small $14 / Medium $20 / Large $28.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be7ae04c-58fe-4a65-b2ee-c2c3a7f92ba5/ElIncaPeruvianCuisine_Parihuela.jpg",
+        "category": "Soups",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tomato broth",
             "Red pepper broth",
             "Aji panca",
@@ -437,26 +423,26 @@
             "Squid",
             "Mussel"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  19,
-        "title":  "Chupe de Camarones",
-        "price":  null,
-        "description":  "Shrimp chowder with rice, corn, cheese, egg, and cream. Small $12 / Medium $18 / Large $26.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/88f0109d-96fb-4c15-895f-9ea54cee20b0/ElIncaPeruvianCuisine_ChupeDeCamarones.jpg",
-        "category":  "Soups",
-        "tags":  [
+        "id": 19,
+        "title": "Chupe de Camarones",
+        "price": null,
+        "description": "Shrimp chowder with rice, corn, cheese, egg, and cream. Small $12 / Medium $18 / Large $26.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/88f0109d-96fb-4c15-895f-9ea54cee20b0/ElIncaPeruvianCuisine_ChupeDeCamarones.jpg",
+        "category": "Soups",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish",
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Shrimp",
             "Rice",
             "Choclo",
@@ -466,48 +452,46 @@
             "Carrots",
             "Green peas"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  20,
-        "title":  "Chilcano de Pescado",
-        "price":  null,
-        "description":  "Light fish broth with basa, green onions, and cilantro. Small $10 / Medium $14 / Large $22.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/4943b083-8283-496e-a3ee-a0a64f080ffa/ElIncaPeruvianCuisine_ChilcanoDePescado.jpg",
-        "category":  "Soups",
-        "tags":  [
+        "id": 20,
+        "title": "Chilcano de Pescado",
+        "price": null,
+        "description": "Light fish broth with basa, green onions, and cilantro. Small $10 / Medium $14 / Large $22.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/4943b083-8283-496e-a3ee-a0a64f080ffa/ElIncaPeruvianCuisine_ChilcanoDePescado.jpg",
+        "category": "Soups",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Fish broth",
             "Basa",
             "Green onions",
             "Cilantro"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  21,
-        "title":  "Quinoa (Soup)",
-        "price":  null,
-        "description":  "Vegetable broth with organic quinoa and mixed vegetables. Small $10 / Medium $14 / Large $22.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/370d143a-4df9-4c64-95f2-7d05aa272024/ElIncaPeruvianCuisine_SopaDeQuinoa.jpg",
-        "category":  "Soups",
-        "tags":  [
+        "id": 21,
+        "title": "Quinoa (Soup)",
+        "price": null,
+        "description": "Vegetable broth with organic quinoa and mixed vegetables. Small $10 / Medium $14 / Large $22.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/370d143a-4df9-4c64-95f2-7d05aa272024/ElIncaPeruvianCuisine_SopaDeQuinoa.jpg",
+        "category": "Soups",
+        "tags": [
             "Vegan",
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Vegetable broth",
             "Organic quinoa",
             "Squash",
@@ -517,24 +501,24 @@
             "Potatoes",
             "Oregano"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  22,
-        "title":  "Leche de Tigre",
-        "price":  16,
-        "description":  "Diced tilapia cured in lime juice with cilantro and red onions. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/517f36e8-9892-4984-8e73-a8cd29b7b2fa/ElIncaPeruvianCuisine_LecheDeTigre.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 22,
+        "title": "Leche de Tigre",
+        "price": 16,
+        "description": "Diced tilapia cured in lime juice with cilantro and red onions. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/517f36e8-9892-4984-8e73-a8cd29b7b2fa/ElIncaPeruvianCuisine_LecheDeTigre.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tilapia",
             "Lime juice",
             "Cilantro",
@@ -542,24 +526,24 @@
             "Choclo",
             "Cancha"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  23,
-        "title":  "Pescado",
-        "price":  22,
-        "description":  "Classic fish ceviche with sweet potato and choclo. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be2c4f6c-3db8-4250-ae5d-b789e7a34f4d/ElIncaPeruvianCuisine_CevicheDePescado.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 23,
+        "title": "Pescado",
+        "price": 22,
+        "description": "Classic fish ceviche with sweet potato and choclo. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be2c4f6c-3db8-4250-ae5d-b789e7a34f4d/ElIncaPeruvianCuisine_CevicheDePescado.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tilapia",
             "Lime juice",
             "Cilantro",
@@ -567,25 +551,25 @@
             "Sweet potato",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  24,
-        "title":  "Mixto",
-        "price":  26,
-        "description":  "Mixed seafood ceviche with fish, shellfish, and octopus. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/05147b08-456a-432b-a1e2-42224c9edfe9/ElIncaPeruvianCuisine_CevicheMixto.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 24,
+        "title": "Mixto",
+        "price": 26,
+        "description": "Mixed seafood ceviche with fish, shellfish, and octopus. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/05147b08-456a-432b-a1e2-42224c9edfe9/ElIncaPeruvianCuisine_CevicheMixto.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tilapia",
             "Lime juice",
             "Cilantro",
@@ -597,27 +581,27 @@
             "Sweet potato",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  {
-            "icon":  "star",
-            "text":  "House Favorite"
+        "isWeekendSpecial": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "House Favorite"
         }
     },
     {
-        "id":  25,
-        "title":  "Trilogia",
-        "price":  26,
-        "description":  "Tilapia ceviche with aji amarillo and aji rocoto. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/2cea93df-60c4-4519-b7eb-9de61efdde19/ElIncaPeruvianCuisine_CevicheTrilogia.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 25,
+        "title": "Trilogia",
+        "price": 26,
+        "description": "Tilapia ceviche with aji amarillo and aji rocoto. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/2cea93df-60c4-4519-b7eb-9de61efdde19/ElIncaPeruvianCuisine_CevicheTrilogia.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tilapia",
             "Lime juice",
             "Cilantro",
@@ -627,23 +611,21 @@
             "Choclo",
             "Cancha"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  26,
-        "title":  "Chicharron",
-        "price":  22,
-        "description":  "Pork-belly ceviche style dish with avocado and lime.",
-        "image":  "https://source.unsplash.com/1600x900/?chicharron,ceviches,peruvian%20food",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 26,
+        "title": "Chicharron",
+        "price": 22,
+        "description": "Pork-belly ceviche style dish with avocado and lime.",
+        "image": "https://source.unsplash.com/1600x900/?chicharron,ceviches,peruvian%20food",
+        "category": "Ceviches",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Fried pork belly",
             "Lime juice",
             "Cilantro",
@@ -651,25 +633,25 @@
             "Red onions",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  27,
-        "title":  "Vegano",
-        "price":  20,
-        "description":  "Vegan ceviche with crisp vegetables and avocado.",
-        "image":  "https://source.unsplash.com/1600x900/?vegano,ceviches,peruvian%20food",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 27,
+        "title": "Vegano",
+        "price": 20,
+        "description": "Vegan ceviche with crisp vegetables and avocado.",
+        "image": "https://source.unsplash.com/1600x900/?vegano,ceviches,peruvian%20food",
+        "category": "Ceviches",
+        "tags": [
             "Vegan",
             "Vegetarian",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Broccoli",
             "Cauliflower",
             "Edamame",
@@ -679,25 +661,25 @@
             "Avocado",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  28,
-        "title":  "El Inka",
-        "price":  26,
-        "description":  "House ceviche trio with salmon, shrimp, and scallop combinations.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f68dac9e-7790-408f-83a5-6f461bd93ebb/High-9145.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 28,
+        "title": "El Inka",
+        "price": 26,
+        "description": "House ceviche trio with salmon, shrimp, and scallop combinations.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f68dac9e-7790-408f-83a5-6f461bd93ebb/High-9145.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Salmon",
             "Avocado",
             "Shrimp",
@@ -707,24 +689,24 @@
             "Cilantro",
             "Sweet potato chips"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  29,
-        "title":  "Tiradito",
-        "price":  24,
-        "description":  "Thinly sliced tilapia in lime and aji amarillo sauce. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fa7eb998-deb2-4f3a-b5b9-d3e058fb5bb0/ElIncaPeruvianCuisine_Tiradito.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 29,
+        "title": "Tiradito",
+        "price": 24,
+        "description": "Thinly sliced tilapia in lime and aji amarillo sauce. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fa7eb998-deb2-4f3a-b5b9-d3e058fb5bb0/ElIncaPeruvianCuisine_Tiradito.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tilapia",
             "Lime juice",
             "Aji amarillo",
@@ -734,46 +716,46 @@
             "Cilantro",
             "Choclo"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  30,
-        "title":  "Carretillero",
-        "price":  28,
-        "description":  "Ceviche de pescado served with fried calamari. Option: sub grouper +$8.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/1cccc555-8793-434e-a341-85131c14471b/ElIncaPeruvianCuisine_CevicheCaretillero.jpg",
-        "category":  "Ceviches",
-        "tags":  [
+        "id": 30,
+        "title": "Carretillero",
+        "price": 28,
+        "description": "Ceviche de pescado served with fried calamari. Option: sub grouper +$8.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/1cccc555-8793-434e-a341-85131c14471b/ElIncaPeruvianCuisine_CevicheCaretillero.jpg",
+        "category": "Ceviches",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Ceviche de pescado",
             "Calamar frito"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  31,
-        "title":  "Jalea",
-        "price":  28,
-        "description":  "Crispy seafood platter served with tartar and criolla salad.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/899b31c4-143e-4db6-81cf-8687a23d9c52/ElIncaPeruvianCuisine_Jalea.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 31,
+        "title": "Jalea",
+        "price": 28,
+        "description": "Crispy seafood platter served with tartar and criolla salad.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/899b31c4-143e-4db6-81cf-8687a23d9c52/ElIncaPeruvianCuisine_Jalea.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Fish",
             "Shrimp",
             "Calamari",
@@ -782,24 +764,24 @@
             "Criolla salad",
             "Fried cassava"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  32,
-        "title":  "Arroz con Mariscos",
-        "price":  30,
-        "description":  "Peruvian-style seafood rice (paella style) with aji amarillo.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/5c2d9265-3772-4d30-963a-73748d121ba1/ElIncaPeruvianCuisine_ArrozConMariscos.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 32,
+        "title": "Arroz con Mariscos",
+        "price": 30,
+        "description": "Peruvian-style seafood rice (paella style) with aji amarillo.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/5c2d9265-3772-4d30-963a-73748d121ba1/ElIncaPeruvianCuisine_ArrozConMariscos.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Octopus",
             "Calamari",
             "Shrimp",
@@ -810,29 +792,29 @@
             "Cilantro",
             "Criolla salad"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  {
-            "icon":  "star",
-            "text":  "House Favorite"
+        "isWeekendSpecial": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "House Favorite"
         }
     },
     {
-        "id":  33,
-        "title":  "Pescado a lo Macho",
-        "price":  36,
-        "description":  "Grouper filet with creamy seafood and aji amarillo sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/452e97da-79de-4b57-a4a9-b184a5ace327/ElIncaPeruvianCuisine_PescadoALoMacho.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 33,
+        "title": "Pescado a lo Macho",
+        "price": 36,
+        "description": "Grouper filet with creamy seafood and aji amarillo sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/452e97da-79de-4b57-a4a9-b184a5ace327/ElIncaPeruvianCuisine_PescadoALoMacho.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Grouper filet",
             "Cream",
             "Aji amarillo",
@@ -843,25 +825,25 @@
             "Crispy sweet potato",
             "Cilantro"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  34,
-        "title":  "Escabeche de Pescado",
-        "price":  26,
-        "description":  "Breaded basa filet in aji panca escabeche sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ce11321b-d769-41d0-a9c4-69592eb80749/ELINKA-FOOD-6348.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 34,
+        "title": "Escabeche de Pescado",
+        "price": 26,
+        "description": "Breaded basa filet in aji panca escabeche sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ce11321b-d769-41d0-a9c4-69592eb80749/ELINKA-FOOD-6348.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Egg",
             "Gluten"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Basa filet",
             "Aji panca",
             "Red onions",
@@ -871,24 +853,24 @@
             "Sweet potato",
             "White rice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  92,
-        "title":  "Pargo Rojo Sudado Con Mariscos",
-        "price":  null,
-        "description":  "Steamed whole red snapper with calamari, shrimp, mussels, tomatoes, red onion, aji panca, and aji amarillo. Served with two sides of your choice. Market price.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/802d0d63-73ac-4efc-bc07-a50301ac6cdf/ElIncaPeruvianCuisine_PargoSudadoConMariscos.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 92,
+        "title": "Pargo Rojo Sudado Con Mariscos",
+        "price": null,
+        "description": "Steamed whole red snapper with calamari, shrimp, mussels, tomatoes, red onion, aji panca, and aji amarillo. Served with two sides of your choice. Market price.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/802d0d63-73ac-4efc-bc07-a50301ac6cdf/ElIncaPeruvianCuisine_PargoSudadoConMariscos.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Whole red snapper",
             "Calamari",
             "Shrimp",
@@ -899,45 +881,45 @@
             "Aji amarillo",
             "Two sides of your choice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  93,
-        "title":  "Pargo Rojo Frito",
-        "price":  null,
-        "description":  "Deep-fried whole red snapper served with two side dishes of your choice. Market price.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/23d52f5f-32bc-4bf3-8416-03567bb09492/ElIncaPeruvianCuisine_EscabecheDePescado.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 93,
+        "title": "Pargo Rojo Frito",
+        "price": null,
+        "description": "Deep-fried whole red snapper served with two side dishes of your choice. Market price.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/23d52f5f-32bc-4bf3-8416-03567bb09492/ElIncaPeruvianCuisine_EscabecheDePescado.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Whole red snapper",
             "Two sides of your choice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  35,
-        "title":  "Fettuccine con Camarones",
-        "price":  30,
-        "description":  "Shrimp fettuccine in a creamy aji panca and aji amarillo sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/9f5f2f4b-fa95-4391-b517-99c8dcd23a80/ElIncaPeruvianCuisine_FettuccineConCamarones.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 35,
+        "title": "Fettuccine con Camarones",
+        "price": 30,
+        "description": "Shrimp fettuccine in a creamy aji panca and aji amarillo sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/9f5f2f4b-fa95-4391-b517-99c8dcd23a80/ElIncaPeruvianCuisine_FettuccineConCamarones.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish",
             "Dairy",
             "Gluten"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Shrimp",
             "Fettuccine",
             "Cream",
@@ -945,24 +927,24 @@
             "Aji amarillo",
             "Cilantro"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  36,
-        "title":  "Cau Cau de Mariscos",
-        "price":  30,
-        "description":  "Seafood stew with potatoes, vegetables, and white rice.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/6817fcc2-c220-4c18-8972-478f70216794/ELINKA-FOOD-6146.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 36,
+        "title": "Cau Cau de Mariscos",
+        "price": 30,
+        "description": "Seafood stew with potatoes, vegetables, and white rice.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/6817fcc2-c220-4c18-8972-478f70216794/ELINKA-FOOD-6146.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Shrimp",
             "Calamari",
             "Mussels",
@@ -973,23 +955,21 @@
             "Cilantro",
             "White rice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  37,
-        "title":  "Seco de Cordero",
-        "price":  38,
-        "description":  "Braised New Zealand lamb shank in cilantro sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/e42e56d2-f54b-477b-a279-d695c5fc9d4f/ElIncaPeruvianCuisine_SecoDeCordero.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 37,
+        "title": "Seco de Cordero",
+        "price": 38,
+        "description": "Braised New Zealand lamb shank in cilantro sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/e42e56d2-f54b-477b-a279-d695c5fc9d4f/ElIncaPeruvianCuisine_SecoDeCordero.jpg",
+        "category": "Entrees",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Lamb shank",
             "Braised cilantro sauce",
             "Panamito beans",
@@ -997,23 +977,21 @@
             "White rice",
             "Criolla salad"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  38,
-        "title":  "Seco a la Nortena",
-        "price":  36,
-        "description":  "Beef short rib braised in cilantro sauce with chicha de jora.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/820d0706-c155-426b-8ffb-f701b78baa17/ElIncaPeruvianCuisine_SecoALaNortena.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 38,
+        "title": "Seco a la Nortena",
+        "price": 36,
+        "description": "Beef short rib braised in cilantro sauce with chicha de jora.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/820d0706-c155-426b-8ffb-f701b78baa17/ElIncaPeruvianCuisine_SecoALaNortena.jpg",
+        "category": "Entrees",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Beef short rib",
             "Braised cilantro sauce",
             "White rice",
@@ -1022,26 +1000,26 @@
             "Fried cassava",
             "Chicha de jora"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  {
-            "icon":  "star",
-            "text":  "House Favorite"
+        "isWeekendSpecial": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "House Favorite"
         }
     },
     {
-        "id":  39,
-        "title":  "Bistec a lo Pobre",
-        "price":  42,
-        "description":  "10oz AAA Angus striploin with chimichurri and classic sides.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3025d6dd-6b83-4d12-a9d0-945ddc1aa51a/ElIncaPeruvianCuisine_BistecALoPobre.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 39,
+        "title": "Bistec a lo Pobre",
+        "price": 42,
+        "description": "10oz AAA Angus striploin with chimichurri and classic sides.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/3025d6dd-6b83-4d12-a9d0-945ddc1aa51a/ElIncaPeruvianCuisine_BistecALoPobre.jpg",
+        "category": "Entrees",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg"
         ],
-        "ingredients":  [
+        "ingredients": [
             "AAA Angus striploin",
             "Chimichurri",
             "Rice",
@@ -1049,50 +1027,48 @@
             "Panamito beans",
             "Sweet plantains"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  94,
-        "title":  "Adobo de Cerdo",
-        "price":  26,
-        "description":  "Pork shoulder braised in aji panca sauce with chicha de jora, served with white rice and fried cassava.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ec1f222c-6c2f-4192-b331-09ac2f9df14e/ElIncaPeruvianCuisine_AdoboDeCerdo.jpg",
-        "category":  "Entrees",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 94,
+        "title": "Adobo de Cerdo",
+        "price": 26,
+        "description": "Pork shoulder braised in aji panca sauce with chicha de jora, served with white rice and fried cassava.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ec1f222c-6c2f-4192-b331-09ac2f9df14e/ElIncaPeruvianCuisine_AdoboDeCerdo.jpg",
+        "category": "Entrees",
+        "tags": [],
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pork shoulder",
             "Aji panca sauce",
             "Chicha de jora",
             "White rice",
             "Fried cassava"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  40,
-        "title":  "Tacu Tacu",
-        "price":  null,
-        "description":  "Mixed rice and panamito beans with fried egg, aji amarillo, and cilantro. Salmon $38, crema de mariscos $34, lomo saltado $36.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/8de848cb-5c8a-4443-9e90-6b2070c50982/ElIncaPeruvianCuisine_TacuTacuConSalmon.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 40,
+        "title": "Tacu Tacu",
+        "price": null,
+        "description": "Mixed rice and panamito beans with fried egg, aji amarillo, and cilantro. Salmon $38, crema de mariscos $34, lomo saltado $36.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/8de848cb-5c8a-4443-9e90-6b2070c50982/ElIncaPeruvianCuisine_TacuTacuConSalmon.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood",
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish",
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Mixed rice",
             "Panamito beans",
             "Fried egg",
@@ -1102,24 +1078,22 @@
             "Crema de mariscos",
             "Lomo saltado"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  41,
-        "title":  "Lomo Saltado",
-        "price":  32,
-        "description":  "AAA tenderloin stir-fried with onions, tomatoes, and soy sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/218cd84b-c7bb-4720-a687-04ff737530c9/ElIncaPeruvianCuisine_LomoSaltado.jpg",
-        "category":  "Entrees",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 41,
+        "title": "Lomo Saltado",
+        "price": 32,
+        "description": "AAA tenderloin stir-fried with onions, tomatoes, and soy sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/218cd84b-c7bb-4720-a687-04ff737530c9/ElIncaPeruvianCuisine_LomoSaltado.jpg",
+        "category": "Entrees",
+        "tags": [],
+        "allergyWarnings": [
             "Gluten",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "AAA tenderloin",
             "Onions",
             "Tomatoes",
@@ -1127,27 +1101,25 @@
             "Rice",
             "French fries"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  {
-            "icon":  "star",
-            "text":  "House Favorite"
+        "isWeekendSpecial": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "House Favorite"
         }
     },
     {
-        "id":  42,
-        "title":  "Pollo Saltado",
-        "price":  26,
-        "description":  "Chicken thighs stir-fried with vegetables and soy gravy.",
-        "image":  "https://source.unsplash.com/1600x900/?pollo%20saltado,entrees,peruvian%20food",
-        "category":  "Entrees",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 42,
+        "title": "Pollo Saltado",
+        "price": 26,
+        "description": "Chicken thighs stir-fried with vegetables and soy gravy.",
+        "image": "https://source.unsplash.com/1600x900/?pollo%20saltado,entrees,peruvian%20food",
+        "category": "Entrees",
+        "tags": [],
+        "allergyWarnings": [
             "Gluten",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Chicken thighs",
             "Red onions",
             "Roma tomatoes",
@@ -1157,27 +1129,27 @@
             "White rice",
             "Cilantro"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  43,
-        "title":  "Chaufa",
-        "price":  null,
-        "description":  "Peruvian-style fried rice with eggs, sesame oil, and soy. Vegetarian $20, chicken $26, beef $30, seafood $30, especial (chicken, seafood, beef) $36.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/078bc415-47e7-4e84-bbc2-c86c14029d4b/ElIncaPeruvianCuisine_ChaufaDePollo.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 43,
+        "title": "Chaufa",
+        "price": null,
+        "description": "Peruvian-style fried rice with eggs, sesame oil, and soy. Vegetarian $20, chicken $26, beef $30, seafood $30, especial (chicken, seafood, beef) $36.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/078bc415-47e7-4e84-bbc2-c86c14029d4b/ElIncaPeruvianCuisine_ChaufaDePollo.jpg",
+        "category": "Entrees",
+        "tags": [
             "Seafood",
             "Vegetarian"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Shellfish",
             "Egg",
             "Gluten",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Rice",
             "Scrambled eggs",
             "Sesame oil",
@@ -1190,24 +1162,24 @@
             "Seafood option",
             "Especial option"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  44,
-        "title":  "Tallarin Verde",
-        "price":  16,
-        "description":  "Pesto linguini with parmesan, spinach, basil, and cream. Add chicken breast +$12, add 10 oz AAA Angus striploin +$24.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fd6734b0-24f2-4e5e-9d37-9b139b3914ce/ElIncaPeruvianCuisine_TallarinVerdeConCarne.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 44,
+        "title": "Tallarin Verde",
+        "price": 16,
+        "description": "Pesto linguini with parmesan, spinach, basil, and cream. Add chicken breast +$12, add 10 oz AAA Angus striploin +$24.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fd6734b0-24f2-4e5e-9d37-9b139b3914ce/ElIncaPeruvianCuisine_TallarinVerdeConCarne.jpg",
+        "category": "Entrees",
+        "tags": [
             "Vegetarian"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy",
             "Gluten"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Linguini",
             "Parmesan cheese",
             "Spinach",
@@ -1217,46 +1189,42 @@
             "Chicken",
             "AAA Angus striploin"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  45,
-        "title":  "Filet de Pollo a la Plancha",
-        "price":  24,
-        "description":  "Grilled chicken served with white rice, house salad, and chimichurri.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/6ae27064-6f0a-440a-adce-c7be967d175b/ElIncaPeruvianCuisine_PolloALaPlancha.jpg",
-        "category":  "Entrees",
-        "tags":  [
+        "id": 45,
+        "title": "Filet de Pollo a la Plancha",
+        "price": 24,
+        "description": "Grilled chicken served with white rice, house salad, and chimichurri.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/6ae27064-6f0a-440a-adce-c7be967d175b/ElIncaPeruvianCuisine_PolloALaPlancha.jpg",
+        "category": "Entrees",
+        "tags": [
             "Gluten-Free"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Chicken",
             "White rice",
             "House salad",
             "Chimichurri"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  47,
-        "title":  "Aji de Gallina",
-        "price":  28,
-        "description":  "Shredded chicken in creamy aji amarillo sauce.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0db7478a-3f8e-4370-8f17-e8d7e5c5457e/ElIncaPeruvianCuisine_AjiDeGallina.jpg",
-        "category":  "Entrees",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 47,
+        "title": "Aji de Gallina",
+        "price": 28,
+        "description": "Shredded chicken in creamy aji amarillo sauce.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0db7478a-3f8e-4370-8f17-e8d7e5c5457e/ElIncaPeruvianCuisine_AjiDeGallina.jpg",
+        "category": "Entrees",
+        "tags": [],
+        "allergyWarnings": [
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Shredded chicken",
             "Aji amarillo sauce",
             "Parmesan cheese",
@@ -1265,25 +1233,23 @@
             "Botija olive",
             "Boiled potatoes"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  48,
-        "title":  "Tallarin a la Huancaina con Lomo Saltado",
-        "price":  36,
-        "description":  "Fettuccine in huancaina cream with AAA tenderloin lomo saltado.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/af9efefa-5412-4006-89d0-99f4405c209d/ElIncaPeruvianCuisine_PargoFrito.jpg",
-        "category":  "Entrees",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 48,
+        "title": "Tallarin a la Huancaina con Lomo Saltado",
+        "price": 36,
+        "description": "Fettuccine in huancaina cream with AAA tenderloin lomo saltado.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/af9efefa-5412-4006-89d0-99f4405c209d/ElIncaPeruvianCuisine_PargoFrito.jpg",
+        "category": "Entrees",
+        "tags": [],
+        "allergyWarnings": [
             "Dairy",
             "Gluten",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Fettuccine",
             "Huancaina cream",
             "AAA tenderloin",
@@ -1295,20 +1261,20 @@
             "Soy sauce",
             "Cilantro"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  95,
-        "title":  "Peruvian Surf & Turf",
-        "price":  72,
-        "description":  "Shareable platter with lomo saltado, tacu tacu, and grouper pescado a lo macho.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/9401907f-283b-41d3-a3c3-71b13ab8963a/ElIncaPeruvianCuisine_PeruvianSurfAndTurf.jpg",
-        "category":  "To Share",
-        "tags":  [
+        "id": 95,
+        "title": "Peruvian Surf & Turf",
+        "price": 72,
+        "description": "Shareable platter with lomo saltado, tacu tacu, and grouper pescado a lo macho.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/9401907f-283b-41d3-a3c3-71b13ab8963a/ElIncaPeruvianCuisine_PeruvianSurfAndTurf.jpg",
+        "category": "To Share",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish",
             "Egg",
@@ -1316,128 +1282,119 @@
             "Gluten",
             "Soy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Lomo saltado",
             "Tacu tacu",
             "Grouper pescado a lo macho"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  96,
-        "title":  "Trio Marino",
-        "price":  66,
-        "description":  "Shareable seafood platter with ceviche de pescado, calamar, and arroz con mariscos.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/c6797cc9-6db2-4035-8791-01ace977ba26/ElIncaPeruvianCuisine_TrioMarino.jpg",
-        "category":  "To Share",
-        "tags":  [
+        "id": 96,
+        "title": "Trio Marino",
+        "price": 66,
+        "description": "Shareable seafood platter with ceviche de pescado, calamar, and arroz con mariscos.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/c6797cc9-6db2-4035-8791-01ace977ba26/ElIncaPeruvianCuisine_TrioMarino.jpg",
+        "category": "To Share",
+        "tags": [
             "Seafood"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Fish",
             "Shellfish"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Ceviche de pescado",
             "Calamar",
             "Arroz con mariscos"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  97,
-        "title":  "Inka Criollo",
-        "price":  70,
-        "description":  "Shareable criollo platter with aji de gallina, tacu tacu, and seco de carne.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/c239fd73-0468-4378-bb8d-7c3dfd84e94b/ElIncaPeruvianCuisine_InkaCriollo.jpg",
-        "category":  "To Share",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 97,
+        "title": "Inka Criollo",
+        "price": 70,
+        "description": "Shareable criollo platter with aji de gallina, tacu tacu, and seco de carne.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/c239fd73-0468-4378-bb8d-7c3dfd84e94b/ElIncaPeruvianCuisine_InkaCriollo.jpg",
+        "category": "To Share",
+        "tags": [],
+        "allergyWarnings": [
             "Egg",
             "Dairy",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Aji de gallina",
             "Tacu tacu",
             "Seco de carne"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  49,
-        "title":  "Pisco Sour",
-        "price":  null,
-        "description":  "A bright Peruvian classic with silky foam, crisp citrus, and aromatic bitters in every sip.",
-        "image":  "https://source.unsplash.com/1600x900/?pisco%20sour,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 49,
+        "title": "Pisco Sour",
+        "price": null,
+        "description": "A bright Peruvian classic with silky foam, crisp citrus, and aromatic bitters in every sip.",
+        "image": "https://source.unsplash.com/1600x900/?pisco%20sour,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Lime juice",
             "Gomme syrup",
             "Egg white",
             "Angostura bitters"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  50,
-        "title":  "Maracuya Sour",
-        "price":  null,
-        "description":  "Tropical passion fruit meets pisco in a velvety, tangy cocktail with refreshing balance.",
-        "image":  "https://source.unsplash.com/1600x900/?maracuya%20sour,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 50,
+        "title": "Maracuya Sour",
+        "price": null,
+        "description": "Tropical passion fruit meets pisco in a velvety, tangy cocktail with refreshing balance.",
+        "image": "https://source.unsplash.com/1600x900/?maracuya%20sour,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Passion fruit pulp",
             "Gomme syrup",
             "Egg white",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  51,
-        "title":  "Chilcano",
-        "price":  null,
-        "description":  "A lively highball of pisco, citrus, and ginger ale that is light, zesty, and easy to love.",
-        "image":  "https://source.unsplash.com/1600x900/?chilcano,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 51,
+        "title": "Chilcano",
+        "price": null,
+        "description": "A lively highball of pisco, citrus, and ginger ale that is light, zesty, and easy to love.",
+        "image": "https://source.unsplash.com/1600x900/?chilcano,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Lime juice",
             "Gomme syrup",
@@ -1445,52 +1402,47 @@
             "Ginger ale",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  52,
-        "title":  "El Inka Punch",
-        "price":  null,
-        "description":  "A smooth pineapple-forward pisco punch with a citrus lift and a clean finish.",
-        "image":  "https://source.unsplash.com/1600x900/?el%20inka%20punch,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 52,
+        "title": "El Inka Punch",
+        "price": null,
+        "description": "A smooth pineapple-forward pisco punch with a citrus lift and a clean finish.",
+        "image": "https://source.unsplash.com/1600x900/?el%20inka%20punch,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Pineapple juice",
             "Gomme syrup",
             "Lime juice",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  53,
-        "title":  "Peruvian Mule",
-        "price":  null,
-        "description":  "A minty, citrusy mule with pisco and ginger sparkle for a bold, refreshing kick.",
-        "image":  "https://source.unsplash.com/1600x900/?peruvian%20mule,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
+        "id": 53,
+        "title": "Peruvian Mule",
+        "price": null,
+        "description": "A minty, citrusy mule with pisco and ginger sparkle for a bold, refreshing kick.",
+        "image": "https://source.unsplash.com/1600x900/?peruvian%20mule,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Gluten",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Lime juice",
             "Gomme syrup",
@@ -1499,26 +1451,23 @@
             "Ginger ale",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  54,
-        "title":  "Peruvian Summer",
-        "price":  null,
-        "description":  "A vibrant coconut and cherry pisco blend with fresh mint and a breezy tropical profile.",
-        "image":  "https://source.unsplash.com/1600x900/?peruvian%20summer,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 54,
+        "title": "Peruvian Summer",
+        "price": null,
+        "description": "A vibrant coconut and cherry pisco blend with fresh mint and a breezy tropical profile.",
+        "image": "https://source.unsplash.com/1600x900/?peruvian%20summer,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Coconut water",
             "Cherry syrup",
@@ -1526,26 +1475,23 @@
             "Mint leaves",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  55,
-        "title":  "Strawberry Chilcano",
-        "price":  null,
-        "description":  "Juicy strawberry and mint brighten this bubbly pisco cooler with a playful twist.",
-        "image":  "https://source.unsplash.com/1600x900/?strawberry%20chilcano,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 55,
+        "title": "Strawberry Chilcano",
+        "price": null,
+        "description": "Juicy strawberry and mint brighten this bubbly pisco cooler with a playful twist.",
+        "image": "https://source.unsplash.com/1600x900/?strawberry%20chilcano,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Strawberry puree",
             "Lime juice",
@@ -1554,51 +1500,45 @@
             "Ginger ale",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  56,
-        "title":  "El Capitan",
-        "price":  null,
-        "description":  "A spirit-forward pisco and sweet vermouth cocktail with bitters and elegant depth.",
-        "image":  "https://source.unsplash.com/1600x900/?el%20capitan,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 56,
+        "title": "El Capitan",
+        "price": null,
+        "description": "A spirit-forward pisco and sweet vermouth cocktail with bitters and elegant depth.",
+        "image": "https://source.unsplash.com/1600x900/?el%20capitan,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Sweet vermouth",
             "Angostura bitters",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  57,
-        "title":  "Piscopolitan",
-        "price":  null,
-        "description":  "A pisco spin on the cosmopolitan, fruity and crisp with a smooth citrus finish.",
-        "image":  "https://source.unsplash.com/1600x900/?piscopolitan,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 57,
+        "title": "Piscopolitan",
+        "price": null,
+        "description": "A pisco spin on the cosmopolitan, fruity and crisp with a smooth citrus finish.",
+        "image": "https://source.unsplash.com/1600x900/?piscopolitan,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Triple sec",
             "Cranberry juice",
@@ -1606,26 +1546,23 @@
             "Gomme syrup",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  58,
-        "title":  "Detox Fresco",
-        "price":  null,
-        "description":  "A clean and cooling mix of pisco, cucumber, mint, and soda with floral notes.",
-        "image":  "https://source.unsplash.com/1600x900/?detox%20fresco,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 58,
+        "title": "Detox Fresco",
+        "price": null,
+        "description": "A clean and cooling mix of pisco, cucumber, mint, and soda with floral notes.",
+        "image": "https://source.unsplash.com/1600x900/?detox%20fresco,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "St-Germain",
             "Lime juice",
@@ -1635,26 +1572,23 @@
             "Soda",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  59,
-        "title":  "Peruvian Sling",
-        "price":  null,
-        "description":  "A layered tropical sling with pisco, gin, and pineapple for a fruity aromatic profile.",
-        "image":  "https://source.unsplash.com/1600x900/?peruvian%20sling,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 59,
+        "title": "Peruvian Sling",
+        "price": null,
+        "description": "A layered tropical sling with pisco, gin, and pineapple for a fruity aromatic profile.",
+        "image": "https://source.unsplash.com/1600x900/?peruvian%20sling,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Gin",
             "Triple sec",
@@ -1664,26 +1598,23 @@
             "Pineapple juice",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  60,
-        "title":  "Purgatorio",
-        "price":  null,
-        "description":  "A bold blend of mango, aperol, and pisco with bright citrus and bittersweet character.",
-        "image":  "https://source.unsplash.com/1600x900/?purgatorio,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 60,
+        "title": "Purgatorio",
+        "price": null,
+        "description": "A bold blend of mango, aperol, and pisco with bright citrus and bittersweet character.",
+        "image": "https://source.unsplash.com/1600x900/?purgatorio,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Mango puree",
             "St-Germain",
@@ -1692,26 +1623,24 @@
             "Ice",
             "Orange peel"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  61,
-        "title":  "Spicy Llama",
-        "price":  null,
-        "description":  "A fiery-smooth pisco cocktail with jalapeno heat, pineapple sweetness, and silky foam.",
-        "image":  "https://source.unsplash.com/1600x900/?spicy%20llama,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 61,
+        "title": "Spicy Llama",
+        "price": null,
+        "description": "A fiery-smooth pisco cocktail with jalapeno heat, pineapple sweetness, and silky foam.",
+        "image": "https://source.unsplash.com/1600x900/?spicy%20llama,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Tequila",
             "Lime juice",
@@ -1721,26 +1650,23 @@
             "Ice",
             "Angostura bitters"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  62,
-        "title":  "Golden Margarita",
-        "price":  null,
-        "description":  "A golden-fruit margarita with citrus snap and a rich, sunny finish.",
-        "image":  "https://source.unsplash.com/1600x900/?golden%20margarita,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 62,
+        "title": "Golden Margarita",
+        "price": null,
+        "description": "A golden-fruit margarita with citrus snap and a rich, sunny finish.",
+        "image": "https://source.unsplash.com/1600x900/?golden%20margarita,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tequila",
             "Lime juice",
             "Triple sec",
@@ -1748,26 +1674,24 @@
             "Ice",
             "Mint leaves"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  63,
-        "title":  "Pina Colada",
-        "price":  null,
-        "description":  "Creamy coconut and ripe pineapple create a classic frozen escape in every glass.",
-        "image":  "https://source.unsplash.com/1600x900/?pina%20colada,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 63,
+        "title": "Pina Colada",
+        "price": null,
+        "description": "Creamy coconut and ripe pineapple create a classic frozen escape in every glass.",
+        "image": "https://source.unsplash.com/1600x900/?pina%20colada,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "White rum",
             "Malibu",
             "Coconut milk",
@@ -1776,52 +1700,46 @@
             "Ice",
             "Cherries"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  64,
-        "title":  "Mojito",
-        "price":  null,
-        "description":  "A crisp rum refresher with mint and lime, brightened by a clean, cooling finish.",
-        "image":  "https://source.unsplash.com/1600x900/?mojito,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 64,
+        "title": "Mojito",
+        "price": null,
+        "description": "A crisp rum refresher with mint and lime, brightened by a clean, cooling finish.",
+        "image": "https://source.unsplash.com/1600x900/?mojito,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "White rum",
             "Lime juice",
             "Gomme syrup",
             "Mint leaves",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  65,
-        "title":  "Margarita",
-        "price":  null,
-        "description":  "The timeless tequila favorite: tangy lime, orange notes, and a perfectly refreshing bite.",
-        "image":  "https://source.unsplash.com/1600x900/?margarita,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 65,
+        "title": "Margarita",
+        "price": null,
+        "description": "The timeless tequila favorite: tangy lime, orange notes, and a perfectly refreshing bite.",
+        "image": "https://source.unsplash.com/1600x900/?margarita,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tequila",
             "Triple sec",
             "Lime juice",
@@ -1829,26 +1747,23 @@
             "Ice",
             "Salt"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  66,
-        "title":  "Margarita Maracuya",
-        "price":  null,
-        "description":  "A tropical margarita with passion fruit sweetness and a vibrant citrus edge.",
-        "image":  "https://source.unsplash.com/1600x900/?margarita%20maracuya,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 66,
+        "title": "Margarita Maracuya",
+        "price": null,
+        "description": "A tropical margarita with passion fruit sweetness and a vibrant citrus edge.",
+        "image": "https://source.unsplash.com/1600x900/?margarita%20maracuya,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tequila",
             "Triple sec",
             "Lime juice",
@@ -1857,26 +1772,23 @@
             "Ice",
             "Sugar or salt"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  67,
-        "title":  "Margarita Fresa",
-        "price":  null,
-        "description":  "A juicy strawberry margarita with smooth tequila and a lively citrus spark.",
-        "image":  "https://source.unsplash.com/1600x900/?margarita%20fresa,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 67,
+        "title": "Margarita Fresa",
+        "price": null,
+        "description": "A juicy strawberry margarita with smooth tequila and a lively citrus spark.",
+        "image": "https://source.unsplash.com/1600x900/?margarita%20fresa,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Tequila",
             "Triple sec",
             "Lime juice",
@@ -1885,26 +1797,23 @@
             "Ice",
             "Sugar or salt"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  68,
-        "title":  "Chicha Sour",
-        "price":  null,
-        "description":  "A Peruvian-inspired sour blending pisco and chicha morada with warming cinnamon aroma.",
-        "image":  "https://source.unsplash.com/1600x900/?chicha%20sour,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 68,
+        "title": "Chicha Sour",
+        "price": null,
+        "description": "A Peruvian-inspired sour blending pisco and chicha morada with warming cinnamon aroma.",
+        "image": "https://source.unsplash.com/1600x900/?chicha%20sour,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Purple corn drink",
             "Lime juice",
@@ -1912,26 +1821,24 @@
             "Ice",
             "Ground cinnamon"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  69,
-        "title":  "Red Sangria",
-        "price":  null,
-        "description":  "A fruity red wine sangria layered with citrus, spice, and a refreshing sparkle.",
-        "image":  "https://source.unsplash.com/1600x900/?red%20sangria,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
+        "id": 69,
+        "title": "Red Sangria",
+        "price": null,
+        "description": "A fruity red wine sangria layered with citrus, spice, and a refreshing sparkle.",
+        "image": "https://source.unsplash.com/1600x900/?red%20sangria,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Gluten",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Rum",
             "Triple sec",
             "Cherry whisky",
@@ -1942,26 +1849,23 @@
             "Chopped fruit",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  70,
-        "title":  "White Sangria",
-        "price":  null,
-        "description":  "Bright and refreshing white sangria with citrus, fruit, and a lightly sweet finish.",
-        "image":  "https://source.unsplash.com/1600x900/?white%20sangria,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 70,
+        "title": "White Sangria",
+        "price": null,
+        "description": "Bright and refreshing white sangria with citrus, fruit, and a lightly sweet finish.",
+        "image": "https://source.unsplash.com/1600x900/?white%20sangria,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "White rum",
             "Triple sec",
             "Gomme syrup",
@@ -1971,50 +1875,46 @@
             "Chopped fruit",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  71,
-        "title":  "Old Fashioned",
-        "price":  null,
-        "description":  "A refined bourbon classic, spirit-forward and smooth with subtle sweetness and orange aroma.",
-        "image":  "https://source.unsplash.com/1600x900/?old%20fashioned,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
+        "id": 71,
+        "title": "Old Fashioned",
+        "price": null,
+        "description": "A refined bourbon classic, spirit-forward and smooth with subtle sweetness and orange aroma.",
+        "image": "https://source.unsplash.com/1600x900/?old%20fashioned,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Gluten",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Bourbon",
             "Gomme syrup",
             "Ice",
             "Orange peel or orange slice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  72,
-        "title":  "Ceasar",
-        "price":  null,
-        "description":  "A savory, bold vodka cocktail with clamato spice and a briny, brunch-ready character.",
-        "image":  "https://source.unsplash.com/1600x900/?ceasar,drinks,peruvian%20food",
-        "category":  "Drinks",
-        "tags":  [
-            "Seafood",
-            "Gluten-Free",
+        "id": 72,
+        "title": "Ceasar",
+        "price": null,
+        "description": "A savory, bold vodka cocktail with clamato spice and a briny, brunch-ready character.",
+        "image": "https://source.unsplash.com/1600x900/?ceasar,drinks,peruvian%20food",
+        "category": "Drinks",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Vodka",
             "Worcestershire sauce",
             "Tabasco",
@@ -2024,24 +1924,22 @@
             "Clamato",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  73,
-        "title":  "Tres Leches",
-        "price":  null,
-        "description":  "Ultra-moist sponge cake soaked in three milks, topped with light cream for a sweet, silky finish.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cf339987-843d-4114-b708-4a130d5e8614/ElIncaPeruvianCuisine_TresLeches.jpg",
-        "category":  "Desserts",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 73,
+        "title": "Tres Leches",
+        "price": null,
+        "description": "Ultra-moist sponge cake soaked in three milks, topped with light cream for a sweet, silky finish.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cf339987-843d-4114-b708-4a130d5e8614/ElIncaPeruvianCuisine_TresLeches.jpg",
+        "category": "Desserts",
+        "tags": [],
+        "allergyWarnings": [
             "Dairy",
             "Gluten"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Sponge cake",
             "Evaporated milk",
             "Condensed milk",
@@ -2049,49 +1947,48 @@
             "Whipped cream",
             "Cinnamon"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  74,
-        "title":  "Crema Volteada",
-        "price":  null,
-        "description":  "Classic Peruvian caramel flan with a smooth custard body and glossy golden syrup.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ded742ed-8a38-4e29-986a-402594eed298/ElIncaPeruvianCuisine_CremaVolteada.jpg",
-        "category":  "Desserts",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 74,
+        "title": "Crema Volteada",
+        "price": null,
+        "description": "Classic Peruvian caramel flan with a smooth custard body and glossy golden syrup.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ded742ed-8a38-4e29-986a-402594eed298/ElIncaPeruvianCuisine_CremaVolteada.jpg",
+        "category": "Desserts",
+        "tags": [],
+        "allergyWarnings": [
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Sugar caramel",
             "Evaporated milk",
             "Condensed milk",
             "Eggs",
             "Vanilla"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  75,
-        "title":  "Suspiro a la Limena",
-        "price":  null,
-        "description":  "Iconic Lima dessert of rich manjar cream crowned with port-kissed meringue and cinnamon.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/606f54c3-cd74-4f8f-a0c1-dab2bea6b082/ElIncaPeruvianCuisine_SuspiroALaLimena.jpg",
-        "category":  "Desserts",
-        "tags":  [
-            "Alcoholic"
+        "id": 75,
+        "title": "Suspiro a la Limena",
+        "price": null,
+        "description": "Iconic Lima dessert of rich manjar cream crowned with port-kissed meringue and cinnamon.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/606f54c3-cd74-4f8f-a0c1-dab2bea6b082/ElIncaPeruvianCuisine_SuspiroALaLimena.jpg",
+        "category": "Desserts",
+        "tags": [
+            "Vegetarian",
+            "Gluten-Free"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Egg",
             "Dairy",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Evaporated milk",
             "Condensed milk",
             "Egg yolks",
@@ -2101,24 +1998,22 @@
             "Cinnamon",
             "Vanilla"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  76,
-        "title":  "Helado de Lucuma",
-        "price":  null,
-        "description":  "Creamy Andean lucuma ice cream with natural caramel-maple notes and a velvety texture.",
-        "image":  "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/1e33d91c-2478-43d1-82f3-3b2b1c2d6ae2/ElIncaPeruvianCuisine_HeladoDeLucuma.jpg",
-        "category":  "Desserts",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 76,
+        "title": "Helado de Lucuma",
+        "price": null,
+        "description": "Creamy Andean lucuma ice cream with natural caramel-maple notes and a velvety texture.",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/1e33d91c-2478-43d1-82f3-3b2b1c2d6ae2/ElIncaPeruvianCuisine_HeladoDeLucuma.jpg",
+        "category": "Desserts",
+        "tags": [],
+        "allergyWarnings": [
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Lucuma pulp",
             "Milk",
             "Cream",
@@ -2126,24 +2021,22 @@
             "Sugar",
             "Vanilla"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  77,
-        "title":  "Helado de Maracuya",
-        "price":  null,
-        "description":  "Refreshing passion fruit ice cream balancing tropical brightness and gentle sweetness.",
-        "image":  "https://source.unsplash.com/1600x900/?helado%20de%20maracuya,desserts,peruvian%20food",
-        "category":  "Desserts",
-        "tags":  [
-
-        ],
-        "allergyWarnings":  [
+        "id": 77,
+        "title": "Helado de Maracuya",
+        "price": null,
+        "description": "Refreshing passion fruit ice cream balancing tropical brightness and gentle sweetness.",
+        "image": "https://source.unsplash.com/1600x900/?helado%20de%20maracuya,desserts,peruvian%20food",
+        "category": "Desserts",
+        "tags": [],
+        "allergyWarnings": [
             "Egg",
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Maracuya pulp",
             "Milk",
             "Cream",
@@ -2151,159 +2044,146 @@
             "Egg yolks",
             "Lime zest"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  78,
-        "title":  "Americano",
-        "price":  null,
-        "description":  "A smooth, full-aroma espresso diluted with hot water for a clean and mellow cup.",
-        "image":  "https://source.unsplash.com/1600x900/?americano,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 78,
+        "title": "Americano",
+        "price": null,
+        "description": "A smooth, full-aroma espresso diluted with hot water for a clean and mellow cup.",
+        "image": "https://source.unsplash.com/1600x900/?americano,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Espresso",
             "Hot water"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  79,
-        "title":  "Capuccino",
-        "price":  null,
-        "description":  "Balanced espresso with steamed milk and airy foam, rich yet light on the palate.",
-        "image":  "https://source.unsplash.com/1600x900/?capuccino,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 79,
+        "title": "Capuccino",
+        "price": null,
+        "description": "Balanced espresso with steamed milk and airy foam, rich yet light on the palate.",
+        "image": "https://source.unsplash.com/1600x900/?capuccino,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Espresso",
             "Steamed milk",
             "Milk foam",
             "Cocoa powder"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  80,
-        "title":  "Latte",
-        "price":  null,
-        "description":  "Velvety espresso layered with steamed milk for a creamy, comforting coffee classic.",
-        "image":  "https://source.unsplash.com/1600x900/?latte,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 80,
+        "title": "Latte",
+        "price": null,
+        "description": "Velvety espresso layered with steamed milk for a creamy, comforting coffee classic.",
+        "image": "https://source.unsplash.com/1600x900/?latte,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Espresso",
             "Steamed milk",
             "Light foam"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  81,
-        "title":  "Espresso",
-        "price":  null,
-        "description":  "Intense and aromatic short coffee shot with deep crema and bold flavor.",
-        "image":  "https://source.unsplash.com/1600x900/?espresso,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 81,
+        "title": "Espresso",
+        "price": null,
+        "description": "Intense and aromatic short coffee shot with deep crema and bold flavor.",
+        "image": "https://source.unsplash.com/1600x900/?espresso,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
-            "Finely ground coffee",
-            "Filtered water"
-        ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
-    },
-    {
-        "id":  82,
-        "title":  "Double Espresso",
-        "price":  null,
-        "description":  "A double shot for extra body, rich crema, and a stronger caffeine kick.",
-        "image":  "https://source.unsplash.com/1600x900/?double%20espresso,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
-        ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
-            "Finely ground coffee",
-            "Filtered water"
-        ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
-    },
-    {
-        "id":  83,
-        "title":  "Cortadito",
-        "price":  null,
-        "description":  "Bold espresso softened with a touch of warm milk for a short, balanced sip.",
-        "image":  "https://source.unsplash.com/1600x900/?cortadito,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free"
-        ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy"
         ],
-        "ingredients":  [
+        "ingredients": [
+            "Finely ground coffee",
+            "Filtered water"
+        ],
+        "isWeekendSpecial": false,
+        "microcopy": null
+    },
+    {
+        "id": 82,
+        "title": "Double Espresso",
+        "price": null,
+        "description": "A double shot for extra body, rich crema, and a stronger caffeine kick.",
+        "image": "https://source.unsplash.com/1600x900/?double%20espresso,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
+        ],
+        "allergyWarnings": [
+            "Dairy"
+        ],
+        "ingredients": [
+            "Finely ground coffee",
+            "Filtered water"
+        ],
+        "isWeekendSpecial": false,
+        "microcopy": null
+    },
+    {
+        "id": 83,
+        "title": "Cortadito",
+        "price": null,
+        "description": "Bold espresso softened with a touch of warm milk for a short, balanced sip.",
+        "image": "https://source.unsplash.com/1600x900/?cortadito,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
+            "Non-Alcoholic"
+        ],
+        "allergyWarnings": [
+            "Dairy"
+        ],
+        "ingredients": [
             "Espresso",
             "Steamed milk",
             "Sugar optional"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  84,
-        "title":  "Spanish Coffee",
-        "price":  null,
-        "description":  "Warming spiked coffee with liqueur, citrus aroma, and a sweet cream finish.",
-        "image":  "https://source.unsplash.com/1600x900/?spanish%20coffee,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 84,
+        "title": "Spanish Coffee",
+        "price": null,
+        "description": "Warming spiked coffee with liqueur, citrus aroma, and a sweet cream finish.",
+        "image": "https://source.unsplash.com/1600x900/?spanish%20coffee,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Hot coffee",
             "Rum or brandy",
             "Coffee liqueur",
@@ -2311,176 +2191,153 @@
             "Whipped cream",
             "Citrus zest"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  85,
-        "title":  "Irish Coffee",
-        "price":  null,
-        "description":  "Hot coffee and Irish whiskey topped with cream for a smooth, comforting classic.",
-        "image":  "https://source.unsplash.com/1600x900/?irish%20coffee,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegetarian",
+        "id": 85,
+        "title": "Irish Coffee",
+        "price": null,
+        "description": "Hot coffee and Irish whiskey topped with cream for a smooth, comforting classic.",
+        "image": "https://source.unsplash.com/1600x900/?irish%20coffee,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Dairy",
             "Gluten",
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Hot coffee",
             "Irish whiskey",
             "Brown sugar",
             "Heavy cream"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  86,
-        "title":  "Espresso Martini",
-        "price":  null,
-        "description":  "A chic after-dinner cocktail with vodka, espresso, and coffee liqueur, silky and bold.",
-        "image":  "https://source.unsplash.com/1600x900/?espresso%20martini,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 86,
+        "title": "Espresso Martini",
+        "price": null,
+        "description": "A chic after-dinner cocktail with vodka, espresso, and coffee liqueur, silky and bold.",
+        "image": "https://source.unsplash.com/1600x900/?espresso%20martini,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Vodka",
             "Espresso",
             "Coffee liqueur",
             "Simple syrup",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  87,
-        "title":  "Inka Espresso Martini",
-        "price":  null,
-        "description":  "Peruvian twist on the espresso martini, swapping vodka for pisco for aromatic depth.",
-        "image":  "https://source.unsplash.com/1600x900/?inka%20espresso%20martini,coffee,peruvian%20food",
-        "category":  "Coffee",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free",
+        "id": 87,
+        "title": "Inka Espresso Martini",
+        "price": null,
+        "description": "Peruvian twist on the espresso martini, swapping vodka for pisco for aromatic depth.",
+        "image": "https://source.unsplash.com/1600x900/?inka%20espresso%20martini,coffee,peruvian%20food",
+        "category": "Coffee",
+        "tags": [
             "Alcoholic"
         ],
-        "allergyWarnings":  [
+        "allergyWarnings": [
             "Alcohol"
         ],
-        "ingredients":  [
+        "ingredients": [
             "Pisco",
             "Espresso",
             "Coffee liqueur",
             "Simple syrup",
             "Ice"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  88,
-        "title":  "Earl Grey",
-        "price":  null,
-        "description":  "Elegant black tea infused with bergamot, fragrant and bright from first sip to last.",
-        "image":  "https://source.unsplash.com/1600x900/?earl%20grey,tea,peruvian%20food",
-        "category":  "Tea",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 88,
+        "title": "Earl Grey",
+        "price": null,
+        "description": "Elegant black tea infused with bergamot, fragrant and bright from first sip to last.",
+        "image": "https://source.unsplash.com/1600x900/?earl%20grey,tea,peruvian%20food",
+        "category": "Tea",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Black tea leaves",
             "Bergamot oil",
             "Hot water"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  89,
-        "title":  "Camomille",
-        "price":  null,
-        "description":  "Gentle floral infusion with soothing notes, perfect for a calm and relaxing moment.",
-        "image":  "https://source.unsplash.com/1600x900/?camomille,tea,peruvian%20food",
-        "category":  "Tea",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 89,
+        "title": "Camomille",
+        "price": null,
+        "description": "Gentle floral infusion with soothing notes, perfect for a calm and relaxing moment.",
+        "image": "https://source.unsplash.com/1600x900/?camomille,tea,peruvian%20food",
+        "category": "Tea",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Chamomile flowers",
             "Hot water",
             "Honey optional"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  90,
-        "title":  "Peppermint",
-        "price":  null,
-        "description":  "Cool and refreshing herbal tea with crisp mint aroma and a clean finish.",
-        "image":  "https://source.unsplash.com/1600x900/?peppermint,tea,peruvian%20food",
-        "category":  "Tea",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 90,
+        "title": "Peppermint",
+        "price": null,
+        "description": "Cool and refreshing herbal tea with crisp mint aroma and a clean finish.",
+        "image": "https://source.unsplash.com/1600x900/?peppermint,tea,peruvian%20food",
+        "category": "Tea",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Peppermint leaves",
             "Hot water",
             "Honey optional"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     },
     {
-        "id":  91,
-        "title":  "Green Tea",
-        "price":  null,
-        "description":  "Light-bodied tea with delicate vegetal notes and a smooth, revitalizing character.",
-        "image":  "https://source.unsplash.com/1600x900/?green%20tea,tea,peruvian%20food",
-        "category":  "Tea",
-        "tags":  [
-            "Vegan",
-            "Vegetarian",
-            "Gluten-Free"
+        "id": 91,
+        "title": "Green Tea",
+        "price": null,
+        "description": "Light-bodied tea with delicate vegetal notes and a smooth, revitalizing character.",
+        "image": "https://source.unsplash.com/1600x900/?green%20tea,tea,peruvian%20food",
+        "category": "Tea",
+        "tags": [
+            "Non-Alcoholic"
         ],
-        "allergyWarnings":  [
-
-        ],
-        "ingredients":  [
+        "allergyWarnings": [],
+        "ingredients": [
             "Green tea leaves",
             "Hot water",
             "Lemon optional"
         ],
-        "isWeekendSpecial":  false,
-        "microcopy":  null
+        "isWeekendSpecial": false,
+        "microcopy": null
     }
 ]

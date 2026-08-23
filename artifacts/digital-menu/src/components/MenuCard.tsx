@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Heart, Flame, Gift, Star } from "lucide-react";
+import { Heart, Flame, Gift, Star, Sparkles } from "lucide-react";
 import type { MenuItem } from "@/types/menu";
 
 interface MenuCardProps {
@@ -10,113 +10,135 @@ interface MenuCardProps {
 }
 
 const TAG_COLORS: Record<string, string> = {
-  "Gluten-Free": "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300",
-  "Vegetarian": "bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-300",
-  "Vegan": "bg-lime-100 text-lime-700 dark:bg-lime-900/40 dark:text-lime-300",
-  "Nut-Free": "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300",
-  "Seafood": "bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300",
-  "Alcoholic": "bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300",
+  "Gluten-Free": "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200/50",
+  "Vegetarian": "bg-green-100 text-green-800 dark:bg-green-950/60 dark:text-green-300 border-green-200/50",
+  "Vegan": "bg-lime-100 text-lime-800 dark:bg-lime-950/60 dark:text-lime-300 border-lime-200/50",
+  "Nut-Free": "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200/50",
+  "Seafood": "bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200/50",
+  "Alcoholic": "bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300 border-purple-200/50",
+  "Non-Alcoholic": "bg-teal-100 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300 border-teal-200/50",
 };
 
 const MicrocopyIcon = ({ icon }: { icon: string }) => {
   if (icon === "flame") return <Flame className="w-3 h-3 text-orange-500 flex-shrink-0" />;
   if (icon === "gift") return <Gift className="w-3 h-3 text-primary flex-shrink-0" />;
-  return <Star className="w-3 h-3 text-yellow-500 flex-shrink-0" />;
+  return <Star className="w-3 h-3 text-amber-500 flex-shrink-0" />;
 };
 
 const PLACEHOLDER_IMAGE = "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80";
 
 export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }: MenuCardProps) {
   const [imgLoaded, setImgLoaded] = useState(false);
-  const imgSrc = item.image || PLACEHOLDER_IMAGE;
+  const [imgError, setImgError] = useState(false);
+
+  const imgSrc = imgError || !item.image ? PLACEHOLDER_IMAGE : item.image;
 
   return (
-    <div
+    <article
       data-testid={`card-menu-${item.id}`}
-      className="group relative bg-card rounded-2xl overflow-hidden cursor-pointer card-hover"
-      style={{ boxShadow: "var(--shadow-sm)" }}
+      className="group relative bg-card rounded-2xl overflow-hidden cursor-pointer border border-border/60 shadow-xs hover:shadow-md active:scale-[0.98] transition-all duration-200 flex flex-col justify-between"
       onClick={onClick}
     >
-      {/* Image */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+      {/* Image Container */}
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted/60">
         {!imgLoaded && (
-          <div className="absolute inset-0 bg-muted animate-pulse" />
+          <div className="absolute inset-0 bg-muted/80 animate-pulse" />
         )}
         <img
           src={imgSrc}
           alt={item.title}
           loading="lazy"
           onLoad={() => setImgLoaded(true)}
-          className={`w-full h-full object-cover transition-all duration-500 group-hover:scale-105 ${imgLoaded ? "opacity-100" : "opacity-0"}`}
+          onError={() => {
+            setImgError(true);
+            setImgLoaded(true);
+          }}
+          className={`w-full h-full object-cover transition-all duration-500 group-hover:scale-105 ${
+            imgLoaded ? "opacity-100" : "opacity-0"
+          }`}
         />
+
+        {/* Top Gradient Overlay for readability */}
+        <div className="absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-black/40 to-transparent pointer-events-none" />
 
         {/* Weekend Special Badge */}
         {item.isWeekendSpecial && (
-          <div className="absolute top-2 left-2 bg-primary text-primary-foreground text-[10px] font-semibold px-2 py-0.5 rounded-full uppercase tracking-wide">
-            Weekend
+          <div className="absolute top-2 left-2 bg-gradient-to-r from-amber-600 to-orange-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shadow-xs flex items-center gap-1">
+            <Sparkles className="w-2.5 h-2.5" />
+            <span>Special</span>
           </div>
         )}
 
         {/* Favorite Button */}
         <button
+          type="button"
           data-testid={`btn-favorite-${item.id}`}
           onClick={(e) => {
             e.stopPropagation();
             onToggleFavorite(item.id);
           }}
-          className="absolute top-2 right-2 w-8 h-8 rounded-full bg-white/80 dark:bg-black/50 backdrop-blur-sm flex items-center justify-center transition-all duration-150 hover:scale-110 active:scale-95"
+          className="absolute top-2 right-2 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 backdrop-blur-md flex items-center justify-center transition-all duration-150 active:scale-75 text-white"
           aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}
         >
           <Heart
-            className={`w-4 h-4 transition-colors duration-150 ${isFavorite ? "fill-red-500 text-red-500" : "text-gray-500 dark:text-gray-300"}`}
+            className={`w-4 h-4 transition-transform duration-150 ${
+              isFavorite ? "fill-red-500 text-red-500 scale-110" : "text-white/90"
+            }`}
           />
         </button>
       </div>
 
-      {/* Content */}
-      <div className="p-3.5">
-        <div className="flex items-start justify-between gap-2 mb-1">
-          <h3 className="font-serif font-semibold text-foreground text-base leading-tight line-clamp-1">
-            {item.title}
-          </h3>
-          {item.price != null && (
-            <span className="text-primary font-semibold text-sm whitespace-nowrap">
-              ${item.price}
-            </span>
-          )}
-        </div>
-
-        <p className="text-muted-foreground text-xs leading-relaxed line-clamp-2 mb-2.5">
-          {item.description}
-        </p>
-
-        {/* Tags — show up to 2 to keep cards compact */}
-        {item.tags.length > 0 && (
-          <div className="flex flex-wrap gap-1 mb-2">
-            {item.tags.slice(0, 2).map((tag) => (
-              <span
-                key={tag}
-                className={`text-[10px] font-medium px-1.5 py-0.5 rounded-full ${TAG_COLORS[tag] ?? "bg-secondary text-secondary-foreground"}`}
-              >
-                {tag}
-              </span>
-            ))}
-            {item.tags.length > 2 && (
-              <span className="text-[10px] font-medium px-1.5 py-0.5 rounded-full bg-secondary text-muted-foreground">
-                +{item.tags.length - 2}
+      {/* Content Container */}
+      <div className="p-3 flex-1 flex flex-col justify-between">
+        <div>
+          <div className="flex items-baseline justify-between gap-1.5 mb-1">
+            <h3 className="font-serif font-bold text-foreground text-sm sm:text-base leading-snug line-clamp-1 group-hover:text-primary transition-colors">
+              {item.title}
+            </h3>
+            {item.price != null && (
+              <span className="text-primary font-bold text-xs sm:text-sm whitespace-nowrap">
+                ${item.price}
               </span>
             )}
           </div>
-        )}
 
-        {/* Microcopy */}
-        {item.microcopy && (
-          <div className="flex items-center gap-1.5 bg-muted/60 rounded-lg px-2 py-1.5">
-            <MicrocopyIcon icon={item.microcopy.icon} />
-            <span className="text-[11px] text-muted-foreground font-medium">{item.microcopy.text}</span>
-          </div>
-        )}
+          <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed line-clamp-2 mb-2">
+            {item.description}
+          </p>
+        </div>
+
+        <div>
+          {/* Tags — show up to 2 compact tags */}
+          {item.tags.length > 0 && (
+            <div className="flex flex-wrap gap-1 mb-1.5">
+              {item.tags.slice(0, 2).map((tag) => (
+                <span
+                  key={tag}
+                  className={`text-[9px] sm:text-[10px] font-medium px-1.5 py-0.5 rounded-md border ${
+                    TAG_COLORS[tag] ?? "bg-secondary text-secondary-foreground border-transparent"
+                  }`}
+                >
+                  {tag}
+                </span>
+              ))}
+              {item.tags.length > 2 && (
+                <span className="text-[9px] sm:text-[10px] font-medium px-1 py-0.5 rounded-md bg-secondary text-muted-foreground">
+                  +{item.tags.length - 2}
+                </span>
+              )}
+            </div>
+          )}
+
+          {/* Microcopy Pill */}
+          {item.microcopy && (
+            <div className="flex items-center gap-1 bg-primary/10 text-primary border border-primary/20 rounded-md px-1.5 py-0.8 text-[10px] font-medium leading-none">
+              <MicrocopyIcon icon={item.microcopy.icon} />
+              <span className="truncate">{item.microcopy.text}</span>
+            </div>
+          )}
+        </div>
       </div>
-    </div>
+    </article>
   );
 }
+

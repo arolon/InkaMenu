@@ -1,4 +1,5 @@
-import { Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Sparkles, Heart } from "lucide-react";
 import type { MenuItem } from "@/types/menu";
 
 interface WeekendSpecialsProps {
@@ -8,68 +9,94 @@ interface WeekendSpecialsProps {
   onItemClick: (item: MenuItem) => void;
 }
 
+const PLACEHOLDER_IMAGE = "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80";
+
 export default function WeekendSpecials({ items, favorites, onToggleFavorite, onItemClick }: WeekendSpecialsProps) {
   if (items.length === 0) return null;
 
   return (
-    <section className="mb-6" data-testid="section-weekend-specials">
-      <div className="flex items-center gap-2 px-4 mb-3">
-        <Sparkles className="w-4 h-4 text-primary" />
-        <h2 className="font-serif font-bold text-lg text-foreground">Weekend Specials</h2>
-        <div className="flex-1 h-px bg-border" />
+    <section className="mb-5 max-w-5xl mx-auto" data-testid="section-weekend-specials">
+      <div className="flex items-center justify-between px-3.5 sm:px-6 mb-2.5">
+        <div className="flex items-center gap-1.5">
+          <div className="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+            <Sparkles className="w-3.5 h-3.5" />
+          </div>
+          <div>
+            <h2 className="font-serif font-bold text-base sm:text-lg text-foreground leading-tight">
+              Weekend Specials
+            </h2>
+          </div>
+        </div>
+        <span className="text-[11px] font-semibold text-primary uppercase tracking-wider">
+          Limited Availability
+        </span>
       </div>
 
-      <div className="flex gap-3 px-4 overflow-x-auto no-scrollbar pb-1">
-        {items.map((item) => (
-          <div
-            key={item.id}
-            data-testid={`card-special-${item.id}`}
-            onClick={() => onItemClick(item)}
-            className="flex-shrink-0 w-60 rounded-2xl overflow-hidden cursor-pointer card-hover relative"
-            style={{
-              background: "linear-gradient(135deg, hsl(25 65% 48%), hsl(15 70% 52%))",
-              boxShadow: "var(--shadow-md)"
-            }}
-          >
-            <div className="relative aspect-[3/2] overflow-hidden">
-              <img
-                src={item.image}
-                alt={item.title}
-                loading="lazy"
-                className="w-full h-full object-cover mix-blend-overlay opacity-80"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+      <div className="flex gap-3 px-3.5 sm:px-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-1">
+        {items.map((item) => {
+          const isFav = favorites.has(item.id);
+          return (
+            <div
+              key={item.id}
+              data-testid={`card-special-${item.id}`}
+              onClick={() => onItemClick(item)}
+              className="snap-start flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden cursor-pointer active:scale-[0.98] transition-all duration-200 relative border border-amber-500/30 shadow-sm hover:shadow-md"
+              style={{
+                background: "linear-gradient(135deg, hsl(25 70% 45%), hsl(15 75% 50%))",
+              }}
+            >
+              <div className="relative aspect-[16/10] overflow-hidden">
+                <img
+                  src={item.image || PLACEHOLDER_IMAGE}
+                  alt={item.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover mix-blend-overlay opacity-85 hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
 
-              <button
-                data-testid={`btn-special-favorite-${item.id}`}
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onToggleFavorite(item.id);
-                }}
-                className="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center"
-              >
-                <svg
-                  className={`w-3.5 h-3.5 ${favorites.has(item.id) ? "fill-red-400 text-red-400" : "fill-none text-white"}`}
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
+                {/* Favorite button */}
+                <button
+                  type="button"
+                  data-testid={`btn-special-favorite-${item.id}`}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onToggleFavorite(item.id);
+                  }}
+                  className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 hover:bg-black/60 backdrop-blur-md flex items-center justify-center text-white active:scale-75 transition-all"
+                  aria-label={isFav ? "Remove favorite" : "Add favorite"}
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                </svg>
-              </button>
+                  <Heart
+                    className={`w-3.5 h-3.5 transition-transform duration-150 ${
+                      isFav ? "fill-red-500 text-red-500 scale-110" : "text-white"
+                    }`}
+                  />
+                </button>
 
-              <div className="absolute bottom-0 left-0 right-0 p-3">
-                <p className="text-white font-serif font-bold text-base leading-tight line-clamp-1">{item.title}</p>
-                <p className="text-white/80 text-xs mt-0.5">${item.price}</p>
+                {/* Bottom details on image */}
+                <div className="absolute bottom-0 left-0 right-0 p-3 flex items-end justify-between gap-2">
+                  <div className="flex-1 min-w-0">
+                    <p className="text-white font-serif font-bold text-sm sm:text-base leading-snug truncate">
+                      {item.title}
+                    </p>
+                  </div>
+                  {item.price != null && (
+                    <span className="bg-black/50 backdrop-blur-md text-amber-200 font-bold text-xs px-2.5 py-0.5 rounded-lg border border-amber-200/20 whitespace-nowrap">
+                      ${item.price}
+                    </span>
+                  )}
+                </div>
+              </div>
+
+              <div className="px-3 py-2 bg-black/20 backdrop-blur-xs">
+                <p className="text-white/90 text-xs leading-relaxed line-clamp-2">
+                  {item.description}
+                </p>
               </div>
             </div>
-
-            <div className="px-3 py-2">
-              <p className="text-white/90 text-xs leading-relaxed line-clamp-2">{item.description}</p>
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
 }
+
