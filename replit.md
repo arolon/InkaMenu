@@ -35,5 +35,5 @@ See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and pa
 - Features: category/dietary filters, weekend specials carousel, dish detail modals, favorites (localStorage)
 - Menu data in: `artifacts/digital-menu/src/data/menuData.json`
 - Components: `MenuCard`, `FilterBar`, `ItemModal`, `WeekendSpecials`
-- Fonts: Playfair Display (serif headings) + Inter (sans body)
+- Fonts: DM Serif Display (serif headings) + Inter (sans body)
 - Color palette: warm terracotta / cream / deep brown tones

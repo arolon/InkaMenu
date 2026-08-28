@@ -92,7 +92,7 @@ export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }
       <div className="p-3 flex-1 flex flex-col justify-between">
         <div>
           <div className="flex items-baseline justify-between gap-1.5 mb-1">
-            <h3 className="font-serif font-bold text-foreground text-sm sm:text-base leading-snug line-clamp-1 group-hover:text-primary transition-colors">
+            <h3 className="font-serif text-foreground text-sm sm:text-base leading-snug line-clamp-1 group-hover:text-primary transition-colors">
               {item.title}
             </h3>
             {item.price != null && (

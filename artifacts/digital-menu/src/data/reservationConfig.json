@@ -1,0 +1,183 @@
+{
+  "restaurant": {
+    "name": "El Inka Peruvian Cuisine",
+    "hours": {
+      "sunday": {
+        "open": "11:30",
+        "close": "21:00",
+        "closed": false
+      },
+      "monday": {
+        "open": "11:30",
+        "close": "21:00",
+        "closed": false
+      },
+      "tuesday": {
+        "open": "11:30",
+        "close": "21:00",
+        "closed": false
+      },
+      "wednesday": {
+        "open": "11:30",
+        "close": "21:00",
+        "closed": false
+      },
+      "thursday": {
+        "open": "11:30",
+        "close": "22:00",
+        "closed": false
+      },
+      "friday": {
+        "open": "11:30",
+        "close": "23:00",
+        "closed": false
+      },
+      "saturday": {
+        "open": "11:30",
+        "close": "23:00",
+        "closed": false
+      }
+    },
+    "reservation": {
+      "maxPeople": 20,
+      "minPeople": 1,
+      "minDaysAdvance": 2,
+      "maxDaysAdvance": 90,
+      "timeInterval": 15
+    }
+  },
+  "languages": {
+    "en": {
+      "title": "Reserve Your Table",
+      "subtitle": "Join us for an unforgettable Peruvian dining experience",
+      "sections": {
+        "dateTime": "When would you like to join us?",
+        "contact": "Tell us about yourself",
+        "preferences": "Your preferences",
+        "specialRequests": "Special requests"
+      },
+      "fields": {
+        "date": "Preferred date",
+        "time": "Preferred time",
+        "people": "Number of guests",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "phone": "Phone number",
+        "phoneHelper": "You will receive a confirmation by phone or SMS",
+        "phonePlaceholder": "(XXX) XXX-XXXX",
+        "seatingPreference": "Where would you prefer to sit?",
+        "accessibility": "Accessibility needs",
+        "specialRequests": "Any special requests or notes?"
+      },
+      "options": {
+        "inside": "Inside dining room",
+        "patio": "Outdoor patio",
+        "noPreference": "No preference",
+        "wheelchair": "Wheelchair accessible seating",
+        "hearing": "Hearing assistance needed",
+        "blind": "Visual assistance needed"
+      },
+      "placeholders": {
+        "selectDateFirst": "Please select a date first",
+        "selectTime": "Choose your preferred time",
+        "restaurantClosed": "We are closed on this day",
+        "specialRequests": "Let us know about any dietary restrictions, special occasions, or anything else we should know to make your experience perfect..."
+      },
+      "buttons": {
+        "submit": "Confirm Reservation",
+        "submitting": "Confirming...",
+        "viewMenu": "Browse Menu",
+        "bookAnother": "Book Another Table",
+        "backToMenu": "Back to Menu"
+      },
+      "validation": {
+        "required": "is required",
+        "dateAdvance": "Please make your reservation at least {days} day(s) in advance",
+        "restaurantClosed": "We are closed on this day",
+        "peopleRange": "Please select between {min} and {max} guests",
+        "validPhone": "Please enter a valid 10-digit Canadian phone number (e.g. 416-555-0123)",
+        "validName": "should only contain letters, spaces, hyphens, and apostrophes"
+      },
+      "success": {
+        "title": "Reservation Received!",
+        "message": "Thank you! Your table reservation has been received. You will receive a confirmation by phone or SMS shortly.",
+        "notice": "We will contact you to confirm your table details.",
+        "summaryTitle": "Reservation Summary"
+      },
+      "error": {
+        "title": "Reservation Failed",
+        "message": "Sorry, there was an error processing your reservation. Please try again or contact us directly."
+      },
+      "console": {
+        "welcome": "Welcome to El Inka",
+        "dataMessage": "Your reservation details will appear here once submitted!"
+      }
+    },
+    "es": {
+      "title": "Reserva tu Mesa",
+      "subtitle": "Únete a nosotros para una experiencia gastronómica peruana inolvidable",
+      "sections": {
+        "dateTime": "¿Cuándo te gustaría visitarnos?",
+        "contact": "Cuéntanos sobre ti",
+        "preferences": "Tus preferencias",
+        "specialRequests": "Pedidos especiales"
+      },
+      "fields": {
+        "date": "Fecha preferida",
+        "time": "Hora preferida",
+        "people": "Número de personas",
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "phone": "Número de celular",
+        "phoneHelper": "Recibirás una confirmación por llamada o mensaje de texto",
+        "phonePlaceholder": "(XXX) XXX-XXXX",
+        "seatingPreference": "¿Dónde prefieres sentarte?",
+        "accessibility": "Necesidades de accesibilidad",
+        "specialRequests": "¿Algún pedido especial o nota?"
+      },
+      "options": {
+        "inside": "Sala interior",
+        "patio": "Terraza al aire libre",
+        "noPreference": "Sin preferencia",
+        "wheelchair": "Asiento para silla de ruedas",
+        "hearing": "Necesito asistencia auditiva",
+        "blind": "Necesito asistencia visual"
+      },
+      "placeholders": {
+        "selectDateFirst": "Por favor selecciona una fecha primero",
+        "selectTime": "Elige tu hora preferida",
+        "restaurantClosed": "Estamos cerrados este día",
+        "specialRequests": "Cuéntanos sobre restricciones dietéticas, ocasiones especiales o cualquier cosa que debamos saber para hacer tu experiencia perfecta..."
+      },
+      "buttons": {
+        "submit": "Confirmar Reserva",
+        "submitting": "Confirmando...",
+        "viewMenu": "Ver el Menú",
+        "bookAnother": "Hacer Otra Reserva",
+        "backToMenu": "Volver al Menú"
+      },
+      "validation": {
+        "required": "es obligatorio",
+        "dateAdvance": "Por favor haz tu reserva con al menos {days} día(s) de anticipación",
+        "restaurantClosed": "Estamos cerrados este día",
+        "peopleRange": "Por favor selecciona entre {min} y {max} personas",
+        "validPhone": "Por favor ingresa un número de teléfono canadiense válido de 10 dígitos (ej. 416-555-0123)",
+        "validName": "solo debe contener letras, espacios, guiones y apóstrofes"
+      },
+      "success": {
+        "title": "¡Reserva Recibida!",
+        "message": "¡Gracias! Tu solicitud de reserva ha sido recibida. Recibirás una confirmación por llamada o mensaje de texto pronto.",
+        "notice": "Nos comunicaremos contigo para confirmar los detalles de tu mesa.",
+        "summaryTitle": "Resumen de la Reserva"
+      },
+      "error": {
+        "title": "Reserva Fallida",
+        "message": "Lo sentimos, hubo un error al procesar tu reserva. Por favor intenta de nuevo o contáctanos directamente."
+      },
+      "console": {
+        "welcome": "Bienvenido a El Inka",
+        "dataMessage": "¡Los detalles de tu reserva aparecerán aquí una vez enviados!"
+      }
+    }
+  }
+}
