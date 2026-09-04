@@ -1455,30 +1455,6 @@
         "microcopy": null
     },
     {
-        "id": 54,
-        "title": "Peruvian Summer",
-        "price": null,
-        "description": "A vibrant coconut and cherry pisco blend with fresh mint and a breezy tropical profile.",
-        "image": "https://source.unsplash.com/1600x900/?peruvian%20summer,drinks,peruvian%20food",
-        "category": "Drinks",
-        "tags": [
-            "Alcoholic"
-        ],
-        "allergyWarnings": [
-            "Alcohol"
-        ],
-        "ingredients": [
-            "Pisco",
-            "Coconut water",
-            "Cherry syrup",
-            "Lime juice",
-            "Mint leaves",
-            "Ice"
-        ],
-        "isWeekendSpecial": false,
-        "microcopy": null
-    },
-    {
         "id": 55,
         "title": "Strawberry Chilcano",
         "price": null,
@@ -1550,32 +1526,6 @@
         "microcopy": null
     },
     {
-        "id": 58,
-        "title": "Detox Fresco",
-        "price": null,
-        "description": "A clean and cooling mix of pisco, cucumber, mint, and soda with floral notes.",
-        "image": "https://source.unsplash.com/1600x900/?detox%20fresco,drinks,peruvian%20food",
-        "category": "Drinks",
-        "tags": [
-            "Alcoholic"
-        ],
-        "allergyWarnings": [
-            "Alcohol"
-        ],
-        "ingredients": [
-            "Pisco",
-            "St-Germain",
-            "Lime juice",
-            "Gomme syrup",
-            "Cucumber",
-            "Mint leaves",
-            "Soda",
-            "Ice"
-        ],
-        "isWeekendSpecial": false,
-        "microcopy": null
-    },
-    {
         "id": 59,
         "title": "Peruvian Sling",
         "price": null,
@@ -1597,31 +1547,6 @@
             "Gomme syrup",
             "Pineapple juice",
             "Ice"
-        ],
-        "isWeekendSpecial": false,
-        "microcopy": null
-    },
-    {
-        "id": 60,
-        "title": "Purgatorio",
-        "price": null,
-        "description": "A bold blend of mango, aperol, and pisco with bright citrus and bittersweet character.",
-        "image": "https://source.unsplash.com/1600x900/?purgatorio,drinks,peruvian%20food",
-        "category": "Drinks",
-        "tags": [
-            "Alcoholic"
-        ],
-        "allergyWarnings": [
-            "Alcohol"
-        ],
-        "ingredients": [
-            "Pisco",
-            "Mango puree",
-            "St-Germain",
-            "Aperol",
-            "Lime juice",
-            "Ice",
-            "Orange peel"
         ],
         "isWeekendSpecial": false,
         "microcopy": null
@@ -1649,30 +1574,6 @@
             "Egg white",
             "Ice",
             "Angostura bitters"
-        ],
-        "isWeekendSpecial": false,
-        "microcopy": null
-    },
-    {
-        "id": 62,
-        "title": "Golden Margarita",
-        "price": null,
-        "description": "A golden-fruit margarita with citrus snap and a rich, sunny finish.",
-        "image": "https://source.unsplash.com/1600x900/?golden%20margarita,drinks,peruvian%20food",
-        "category": "Drinks",
-        "tags": [
-            "Alcoholic"
-        ],
-        "allergyWarnings": [
-            "Alcohol"
-        ],
-        "ingredients": [
-            "Tequila",
-            "Lime juice",
-            "Triple sec",
-            "Golden berry syrup",
-            "Ice",
-            "Mint leaves"
         ],
         "isWeekendSpecial": false,
         "microcopy": null
