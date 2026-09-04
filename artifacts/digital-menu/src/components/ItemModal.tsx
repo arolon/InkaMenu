@@ -19,7 +19,7 @@ const TAG_COLORS: Record<string, string> = {
   "Non-Alcoholic": "bg-teal-100 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300 border-teal-200/50",
 };
 
-const PLACEHOLDER_IMAGE = "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80";
+const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
 export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose }: ItemModalProps) {
   const [imgError, setImgError] = useState(false);
@@ -41,7 +41,8 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
 
   if (!item) return null;
 
-  const imgSrc = imgError || !item.image ? PLACEHOLDER_IMAGE : item.image;
+  const isPlaceholder = imgError || !item.image;
+  const imgSrc = isPlaceholder ? PLACEHOLDER_IMAGE : item.image;
 
   return (
     <div
@@ -62,17 +63,21 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
         <div className="w-12 h-1.5 bg-muted-foreground/30 rounded-full mx-auto my-2 sm:hidden flex-shrink-0" />
 
         {/* Hero Image */}
-        <div className="relative aspect-[16/10] sm:aspect-video w-full overflow-hidden bg-muted flex-shrink-0">
+        <div className={`relative aspect-[16/10] sm:aspect-video w-full overflow-hidden flex-shrink-0 ${isPlaceholder ? "bg-muted/40 flex items-center justify-center p-8" : "bg-muted"}`}>
           <img
             src={imgSrc}
             alt={item.title}
             onError={() => setImgError(true)}
-            className="w-full h-full object-cover"
+            className={isPlaceholder ? "w-full h-full object-contain drop-shadow-sm" : "w-full h-full object-cover"}
           />
 
           {/* Gradients */}
-          <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/60 to-transparent pointer-events-none" />
-          <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/70 to-transparent pointer-events-none" />
+          {!isPlaceholder && (
+            <>
+              <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/60 to-transparent pointer-events-none" />
+              <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/70 to-transparent pointer-events-none" />
+            </>
+          )}
 
           {/* Weekend Special Badge */}
           {item.isWeekendSpecial && (
@@ -92,13 +97,6 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
           >
             <X className="w-5 h-5" />
           </button>
-
-          {/* Floating Price Tag */}
-          {item.price != null && (
-            <div className="absolute bottom-3 right-3 bg-black/65 backdrop-blur-md text-white text-lg font-bold px-3.5 py-1 rounded-xl shadow-lg border border-white/10">
-              ${item.price}
-            </div>
-          )}
         </div>
 
         {/* Content Body — scrollable */}

@@ -9,7 +9,7 @@ interface WeekendSpecialsProps {
   onItemClick: (item: MenuItem) => void;
 }
 
-const PLACEHOLDER_IMAGE = "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80";
+const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
 export default function WeekendSpecials({ items, favorites, onToggleFavorite, onItemClick }: WeekendSpecialsProps) {
   if (items.length === 0) return null;
@@ -35,6 +35,9 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
       <div className="flex gap-3 px-3.5 sm:px-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-1">
         {items.map((item) => {
           const isFav = favorites.has(item.id);
+          const isPlaceholder = !item.image;
+          const imgSrc = item.image || PLACEHOLDER_IMAGE;
+
           return (
             <div
               key={item.id}
@@ -47,10 +50,14 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
             >
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src={item.image || PLACEHOLDER_IMAGE}
+                  src={imgSrc}
                   alt={item.title}
                   loading="lazy"
-                  className="w-full h-full object-cover mix-blend-overlay opacity-85 hover:scale-105 transition-transform duration-500"
+                  className={
+                    isPlaceholder
+                      ? "w-full h-full object-contain p-6 mix-blend-overlay opacity-90 hover:scale-105 transition-transform duration-500"
+                      : "w-full h-full object-cover mix-blend-overlay opacity-85 hover:scale-105 transition-transform duration-500"
+                  }
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
 
@@ -73,17 +80,10 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
                 </button>
 
                 {/* Bottom details on image */}
-                <div className="absolute bottom-0 left-0 right-0 p-3 flex items-end justify-between gap-2">
-                  <div className="flex-1 min-w-0">
-                    <p className="text-white font-serif font-bold text-sm sm:text-base leading-snug truncate">
-                      {item.title}
-                    </p>
-                  </div>
-                  {item.price != null && (
-                    <span className="bg-black/50 backdrop-blur-md text-amber-200 font-bold text-xs px-2.5 py-0.5 rounded-lg border border-amber-200/20 whitespace-nowrap">
-                      ${item.price}
-                    </span>
-                  )}
+                <div className="absolute bottom-0 left-0 right-0 p-3">
+                  <p className="text-white font-serif font-bold text-sm sm:text-base leading-snug truncate">
+                    {item.title}
+                  </p>
                 </div>
               </div>
 

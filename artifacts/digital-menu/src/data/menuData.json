@@ -252,7 +252,7 @@
         "id": 12,
         "title": "Ensalada El Inka",
         "price": null,
-        "description": "Fresh salad with avocado dressing. Small $12 / Large $16. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22. Gluten-free for large size only.",
+        "description": "Fresh seasonal salad with avocado dressing. Available in Small or Large. Optional additions: grilled chicken breast, grilled basa filet, or 10oz grilled AAA striploin. Gluten-free for large size only.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/13fd52e9-078b-4d22-9fe1-996369a98ed0/ElIncaPeruvianCuisine_EnsaladaInka.jpg",
         "category": "Salads",
         "tags": [
@@ -277,7 +277,7 @@
         "id": 13,
         "title": "Quinoa (Salad)",
         "price": 14,
-        "description": "Organic quinoa salad with black beans, herbs, and citrus. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "description": "Organic quinoa salad with black beans, herbs, and citrus vinaigrette. Optional additions: grilled chicken breast, grilled basa filet, or 10oz grilled AAA striploin.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/f507f670-647d-47da-b81d-d8e91ecff855/ElIncaPeruvianCuisine_EnsaladaDeQuinoa.jpg",
         "category": "Salads",
         "tags": [
@@ -307,7 +307,7 @@
         "id": 14,
         "title": "Solterito",
         "price": 14,
-        "description": "Andean-style salad with choclo, queso fresco, and botija olives. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "description": "Traditional Andean-style salad with choclo, queso fresco, and botija olives. Optional additions: grilled chicken breast, grilled basa filet, or 10oz grilled AAA striploin.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/efc17117-eab9-4884-a0aa-725c6ef3b2b8/ElIncaPeruvianCuisine_Solterito.jpg",
         "category": "Salads",
         "tags": [
@@ -334,7 +334,7 @@
         "id": 15,
         "title": "Palta Rellena",
         "price": 16,
-        "description": "Whole stuffed avocado with vegetables and mayo. Add grilled chicken breast +$10, grilled basa filet +$10, or 10oz grilled AAA striploin +$22.",
+        "description": "Whole stuffed avocado with fresh vegetables and mayonnaise. Optional additions: grilled chicken breast, grilled basa filet, or 10oz grilled AAA striploin.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/50bd30b9-9efd-4dec-b78c-00c2e2500e92/ElIncaPeruvianCuisine_CevicheElInka.jpg",
         "category": "Salads",
         "tags": [
@@ -360,7 +360,7 @@
         "id": 16,
         "title": "Pollo (Soup)",
         "price": null,
-        "description": "Chicken broth with noodles and vegetables. Small $8 / Medium $12 / Large $18.",
+        "description": "Hearty chicken broth with noodles and garden vegetables. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/df3de3f9-41ab-4faf-be4c-2148498c1933/ElIncaPeruvianCuisine_SopaDePollo.jpg",
         "category": "Soups",
         "tags": [],
@@ -382,7 +382,7 @@
         "id": 17,
         "title": "Aguadito de Pollo",
         "price": null,
-        "description": "Cilantro broth with chicken, rice, and vegetables. Small $9 / Medium $13 / Large $21.",
+        "description": "Traditional cilantro broth with tender chicken, rice, and vegetables. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/0c8a6835-3f1f-4b1f-b8fc-832c62e6358a/ElIncaPeruvianCuisine_AguaditoDePollo.jpg",
         "category": "Soups",
         "tags": [
@@ -403,7 +403,7 @@
         "id": 18,
         "title": "Parihuela",
         "price": null,
-        "description": "Tomato and red pepper seafood broth with aji panca. Small $14 / Medium $20 / Large $28.",
+        "description": "Rich tomato and red pepper seafood broth infused with Peruvian aji panca. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be7ae04c-58fe-4a65-b2ee-c2c3a7f92ba5/ElIncaPeruvianCuisine_Parihuela.jpg",
         "category": "Soups",
         "tags": [
@@ -430,7 +430,7 @@
         "id": 19,
         "title": "Chupe de Camarones",
         "price": null,
-        "description": "Shrimp chowder with rice, corn, cheese, egg, and cream. Small $12 / Medium $18 / Large $26.",
+        "description": "Signature shrimp chowder with rice, corn, queso fresco, egg, and cream. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/88f0109d-96fb-4c15-895f-9ea54cee20b0/ElIncaPeruvianCuisine_ChupeDeCamarones.jpg",
         "category": "Soups",
         "tags": [
@@ -459,7 +459,7 @@
         "id": 20,
         "title": "Chilcano de Pescado",
         "price": null,
-        "description": "Light fish broth with basa, green onions, and cilantro. Small $10 / Medium $14 / Large $22.",
+        "description": "Light, restorative fish broth with basa, green onions, and cilantro. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/4943b083-8283-496e-a3ee-a0a64f080ffa/ElIncaPeruvianCuisine_ChilcanoDePescado.jpg",
         "category": "Soups",
         "tags": [
@@ -482,7 +482,7 @@
         "id": 21,
         "title": "Quinoa (Soup)",
         "price": null,
-        "description": "Vegetable broth with organic quinoa and mixed vegetables. Small $10 / Medium $14 / Large $22.",
+        "description": "Nourishing vegetable broth with organic quinoa and fresh mixed vegetables. Available in Small, Medium, or Large.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/370d143a-4df9-4c64-95f2-7d05aa272024/ElIncaPeruvianCuisine_SopaDeQuinoa.jpg",
         "category": "Soups",
         "tags": [
@@ -508,7 +508,7 @@
         "id": 22,
         "title": "Leche de Tigre",
         "price": 16,
-        "description": "Diced tilapia cured in lime juice with cilantro and red onions. Option: sub grouper +$8.",
+        "description": "Diced tilapia cured in fresh lime juice with cilantro and red onions. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/517f36e8-9892-4984-8e73-a8cd29b7b2fa/ElIncaPeruvianCuisine_LecheDeTigre.jpg",
         "category": "Ceviches",
         "tags": [
@@ -533,7 +533,7 @@
         "id": 23,
         "title": "Pescado",
         "price": 22,
-        "description": "Classic fish ceviche with sweet potato and choclo. Option: sub grouper +$8.",
+        "description": "Classic fish ceviche served with sweet potato and Peruvian choclo. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/be2c4f6c-3db8-4250-ae5d-b789e7a34f4d/ElIncaPeruvianCuisine_CevicheDePescado.jpg",
         "category": "Ceviches",
         "tags": [
@@ -558,7 +558,7 @@
         "id": 24,
         "title": "Mixto",
         "price": 26,
-        "description": "Mixed seafood ceviche with fish, shellfish, and octopus. Option: sub grouper +$8.",
+        "description": "Mixed seafood ceviche with fresh fish, shellfish, and tender octopus. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/05147b08-456a-432b-a1e2-42224c9edfe9/ElIncaPeruvianCuisine_CevicheMixto.jpg",
         "category": "Ceviches",
         "tags": [
@@ -591,7 +591,7 @@
         "id": 25,
         "title": "Trilogia",
         "price": 26,
-        "description": "Tilapia ceviche with aji amarillo and aji rocoto. Option: sub grouper +$8.",
+        "description": "Tilapia ceviche trio featuring classic, aji amarillo, and aji rocoto sauces. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/2cea93df-60c4-4519-b7eb-9de61efdde19/ElIncaPeruvianCuisine_CevicheTrilogia.jpg",
         "category": "Ceviches",
         "tags": [
@@ -696,7 +696,7 @@
         "id": 29,
         "title": "Tiradito",
         "price": 24,
-        "description": "Thinly sliced tilapia in lime and aji amarillo sauce. Option: sub grouper +$8.",
+        "description": "Thinly sliced sashimi-style tilapia in lime and creamy aji amarillo sauce. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fa7eb998-deb2-4f3a-b5b9-d3e058fb5bb0/ElIncaPeruvianCuisine_Tiradito.jpg",
         "category": "Ceviches",
         "tags": [
@@ -723,7 +723,7 @@
         "id": 30,
         "title": "Carretillero",
         "price": 28,
-        "description": "Ceviche de pescado served with fried calamari. Option: sub grouper +$8.",
+        "description": "Classic ceviche de pescado served alongside crispy golden fried calamari. Option to substitute grouper.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/1cccc555-8793-434e-a341-85131c14471b/ElIncaPeruvianCuisine_CevicheCaretillero.jpg",
         "category": "Ceviches",
         "tags": [
@@ -860,7 +860,7 @@
         "id": 92,
         "title": "Pargo Rojo Sudado Con Mariscos",
         "price": null,
-        "description": "Steamed whole red snapper with calamari, shrimp, mussels, tomatoes, red onion, aji panca, and aji amarillo. Served with two sides of your choice. Market price.",
+        "description": "Steamed whole red snapper with calamari, shrimp, mussels, tomatoes, red onion, aji panca, and aji amarillo. Served with two sides of your choice.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/802d0d63-73ac-4efc-bc07-a50301ac6cdf/ElIncaPeruvianCuisine_PargoSudadoConMariscos.jpg",
         "category": "Entrees",
         "tags": [
@@ -888,7 +888,7 @@
         "id": 93,
         "title": "Pargo Rojo Frito",
         "price": null,
-        "description": "Deep-fried whole red snapper served with two side dishes of your choice. Market price.",
+        "description": "Crispy deep-fried whole red snapper served with two side dishes of your choice.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/23d52f5f-32bc-4bf3-8416-03567bb09492/ElIncaPeruvianCuisine_EscabecheDePescado.jpg",
         "category": "Entrees",
         "tags": [
@@ -1055,7 +1055,7 @@
         "id": 40,
         "title": "Tacu Tacu",
         "price": null,
-        "description": "Mixed rice and panamito beans with fried egg, aji amarillo, and cilantro. Salmon $38, crema de mariscos $34, lomo saltado $36.",
+        "description": "Pan-fried blend of seasoned rice and panamito beans with fried egg, aji amarillo, and cilantro. Choice of salmon, crema de mariscos, or lomo saltado.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/8de848cb-5c8a-4443-9e90-6b2070c50982/ElIncaPeruvianCuisine_TacuTacuConSalmon.jpg",
         "category": "Entrees",
         "tags": [
@@ -1136,7 +1136,7 @@
         "id": 43,
         "title": "Chaufa",
         "price": null,
-        "description": "Peruvian-style fried rice with eggs, sesame oil, and soy. Vegetarian $20, chicken $26, beef $30, seafood $30, especial (chicken, seafood, beef) $36.",
+        "description": "Wok-fried Peruvian-style rice with eggs, green onions, sesame oil, and soy sauce. Choice of Vegetarian, Chicken, Beef, Seafood, or Especial (Chicken, Beef & Seafood).",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/078bc415-47e7-4e84-bbc2-c86c14029d4b/ElIncaPeruvianCuisine_ChaufaDePollo.jpg",
         "category": "Entrees",
         "tags": [
@@ -1169,7 +1169,7 @@
         "id": 44,
         "title": "Tallarin Verde",
         "price": 16,
-        "description": "Pesto linguini with parmesan, spinach, basil, and cream. Add chicken breast +$12, add 10 oz AAA Angus striploin +$24.",
+        "description": "Linguini tossed in rich Peruvian spinach-basil pesto with parmesan and cream. Optional additions: grilled chicken breast or 10oz AAA Angus striploin.",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fd6734b0-24f2-4e5e-9d37-9b139b3914ce/ElIncaPeruvianCuisine_TallarinVerdeConCarne.jpg",
         "category": "Entrees",
         "tags": [

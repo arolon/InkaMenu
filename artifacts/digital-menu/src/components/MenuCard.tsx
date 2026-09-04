@@ -25,13 +25,14 @@ const MicrocopyIcon = ({ icon }: { icon: string }) => {
   return <Star className="w-3 h-3 text-amber-500 flex-shrink-0" />;
 };
 
-const PLACEHOLDER_IMAGE = "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80";
+const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
 export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }: MenuCardProps) {
   const [imgLoaded, setImgLoaded] = useState(false);
   const [imgError, setImgError] = useState(false);
 
-  const imgSrc = imgError || !item.image ? PLACEHOLDER_IMAGE : item.image;
+  const isPlaceholder = imgError || !item.image;
+  const imgSrc = isPlaceholder ? PLACEHOLDER_IMAGE : item.image;
 
   return (
     <article
@@ -40,7 +41,7 @@ export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }
       onClick={onClick}
     >
       {/* Image Container */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-muted/60">
+      <div className={`relative aspect-[4/3] w-full overflow-hidden ${isPlaceholder ? "bg-muted/40 flex items-center justify-center p-5" : "bg-muted/60"}`}>
         {!imgLoaded && (
           <div className="absolute inset-0 bg-muted/80 animate-pulse" />
         )}
@@ -53,13 +54,17 @@ export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }
             setImgError(true);
             setImgLoaded(true);
           }}
-          className={`w-full h-full object-cover transition-all duration-500 group-hover:scale-105 ${
-            imgLoaded ? "opacity-100" : "opacity-0"
-          }`}
+          className={`${
+            isPlaceholder
+              ? "w-full h-full object-contain drop-shadow-xs transition-all duration-300 group-hover:scale-105"
+              : "w-full h-full object-cover transition-all duration-500 group-hover:scale-105"
+          } ${imgLoaded ? "opacity-100" : "opacity-0"}`}
         />
 
         {/* Top Gradient Overlay for readability */}
-        <div className="absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-black/40 to-transparent pointer-events-none" />
+        {!isPlaceholder && (
+          <div className="absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-black/40 to-transparent pointer-events-none" />
+        )}
 
         {/* Weekend Special Badge */}
         {item.isWeekendSpecial && (
@@ -91,15 +96,10 @@ export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }
       {/* Content Container */}
       <div className="p-3 flex-1 flex flex-col justify-between">
         <div>
-          <div className="flex items-baseline justify-between gap-1.5 mb-1">
+          <div className="mb-1">
             <h3 className="font-serif font-bold text-foreground text-sm sm:text-base leading-snug line-clamp-1 group-hover:text-primary transition-colors">
               {item.title}
             </h3>
-            {item.price != null && (
-              <span className="text-primary font-bold text-xs sm:text-sm whitespace-nowrap">
-                ${item.price}
-              </span>
-            )}
           </div>
 
           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed line-clamp-2 mb-2">
