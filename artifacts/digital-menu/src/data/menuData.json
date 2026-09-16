@@ -1169,13 +1169,14 @@
         "id": 44,
         "title": "Tallarin Verde",
         "price": 16,
-        "description": "Linguini tossed in rich Peruvian spinach-basil pesto with parmesan and cream. Optional additions: grilled chicken breast or 10oz AAA Angus striploin.",
+        "description": "Linguini tossed in rich Peruvian spinach-basil pesto with parmesan and cream. Optional additions: grilled chicken breast or 10oz AAA Angus striploin. Disclaimer: Contains almonds (the only dish on our menu containing tree nuts).",
         "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/fd6734b0-24f2-4e5e-9d37-9b139b3914ce/ElIncaPeruvianCuisine_TallarinVerdeConCarne.jpg",
         "category": "Entrees",
         "tags": [
             "Vegetarian"
         ],
         "allergyWarnings": [
+            "Tree Nuts (Almonds)",
             "Dairy",
             "Gluten"
         ],
@@ -1184,13 +1185,17 @@
             "Parmesan cheese",
             "Spinach",
             "Basil",
+            "Almonds",
             "Cream",
             "Golden potato",
             "Chicken",
             "AAA Angus striploin"
         ],
         "isWeekendSpecial": false,
-        "microcopy": null
+        "microcopy": {
+            "icon": "alert",
+            "text": "Contains Almonds (Only nut item on menu)"
+        }
     },
     {
         "id": 45,
@@ -1833,7 +1838,7 @@
         "title": "Tres Leches",
         "price": null,
         "description": "Ultra-moist sponge cake soaked in three milks, topped with light cream for a sweet, silky finish.",
-        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cf339987-843d-4114-b708-4a130d5e8614/ElIncaPeruvianCuisine_TresLeches.jpg",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ded742ed-8a38-4e29-986a-402594eed298/ElIncaPeruvianCuisine_CremaVolteada.jpg",
         "category": "Desserts",
         "tags": [],
         "allergyWarnings": [
@@ -1856,7 +1861,7 @@
         "title": "Crema Volteada",
         "price": null,
         "description": "Classic Peruvian caramel flan with a smooth custard body and glossy golden syrup.",
-        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/ded742ed-8a38-4e29-986a-402594eed298/ElIncaPeruvianCuisine_CremaVolteada.jpg",
+        "image": "https://images.squarespace-cdn.com/content/v1/5ab576ae365f02611dac4756/cf339987-843d-4114-b708-4a130d5e8614/ElIncaPeruvianCuisine_TresLeches.jpg",
         "category": "Desserts",
         "tags": [],
         "allergyWarnings": [

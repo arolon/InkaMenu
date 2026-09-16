@@ -303,6 +303,16 @@ export default function MenuPage() {
             )}
           </div>
         )}
+
+        {/* Allergy & Dietary Note */}
+        <footer className="mt-14 pt-8 pb-4 border-t border-border/60 text-center max-w-lg mx-auto px-4">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-muted/80 text-muted-foreground border border-border/80 text-[11px] font-medium mb-2">
+            <span>Nut Allergy Notice</span>
+          </div>
+          <p className="text-muted-foreground text-xs leading-relaxed">
+            All items on our menu are nut-free, with the exception of <strong>Tallarín Verde</strong> which contains almonds. Please inform our staff of any allergies or dietary restrictions prior to ordering.
+          </p>
+        </footer>
       </main>
 
       {/* Floating Back to Top Button */}

@@ -2,7 +2,6 @@ import { useState, useRef, useEffect } from "react";
 import {
   Leaf,
   Wheat,
-  Nut,
   UtensilsCrossed,
   IceCream,
   ChefHat,
@@ -37,7 +36,6 @@ export type DietaryTag =
   | "Gluten-Free"
   | "Vegetarian"
   | "Vegan"
-  | "Nut-Free"
   | "Seafood"
   | "Alcoholic"
   | "Non-Alcoholic";
@@ -91,11 +89,6 @@ const FOOD_TAGS: { label: DietaryTag; icon: React.ReactNode; activeClass: string
     label: "Vegan",
     icon: <Sprout className="w-3 h-3" />,
     activeClass: "bg-lime-600 text-white border-lime-600 shadow-xs",
-  },
-  {
-    label: "Nut-Free",
-    icon: <Nut className="w-3 h-3" />,
-    activeClass: "bg-amber-600 text-white border-amber-600 shadow-xs",
   },
   {
     label: "Seafood",

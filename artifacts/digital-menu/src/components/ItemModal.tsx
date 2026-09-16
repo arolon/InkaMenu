@@ -13,7 +13,6 @@ const TAG_COLORS: Record<string, string> = {
   "Gluten-Free": "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200/50",
   "Vegetarian": "bg-green-100 text-green-800 dark:bg-green-950/60 dark:text-green-300 border-green-200/50",
   "Vegan": "bg-lime-100 text-lime-800 dark:bg-lime-950/60 dark:text-lime-300 border-lime-200/50",
-  "Nut-Free": "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200/50",
   "Seafood": "bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200/50",
   "Alcoholic": "bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300 border-purple-200/50",
   "Non-Alcoholic": "bg-teal-100 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300 border-teal-200/50",
@@ -149,15 +148,23 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
 
           {/* Microcopy note */}
           {item.microcopy && (
-            <div className="flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-xl px-3.5 py-2.5">
-              {item.microcopy.icon === "flame" ? (
+            <div
+              className={`flex items-center gap-2 border rounded-xl px-3.5 py-2.5 ${
+                item.microcopy.icon === "alert"
+                  ? "bg-amber-500/15 border-amber-500/35 text-amber-900 dark:text-amber-200"
+                  : "bg-primary/10 border-primary/20 text-foreground"
+              }`}
+            >
+              {item.microcopy.icon === "alert" ? (
+                <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 flex-shrink-0" />
+              ) : item.microcopy.icon === "flame" ? (
                 <Flame className="w-4 h-4 text-orange-500 flex-shrink-0" />
               ) : item.microcopy.icon === "gift" ? (
                 <Gift className="w-4 h-4 text-primary flex-shrink-0" />
               ) : (
                 <Star className="w-4 h-4 text-amber-500 flex-shrink-0" />
               )}
-              <span className="text-xs font-semibold text-foreground">{item.microcopy.text}</span>
+              <span className="text-xs font-semibold">{item.microcopy.text}</span>
             </div>
           )}
 
@@ -183,14 +190,23 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
 
           {/* Allergy Warnings */}
           {item.allergyWarnings.length > 0 ? (
-            <div className="bg-amber-500/10 border border-amber-500/25 rounded-2xl p-3.5">
-              <h4 className="font-semibold text-amber-600 dark:text-amber-400 text-xs uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                <AlertTriangle className="w-3.5 h-3.5" />
-                Allergy Information
-              </h4>
+            <div className="bg-amber-500/10 border border-amber-500/25 rounded-2xl p-3.5 space-y-2">
+              <div className="flex items-center gap-1.5">
+                <AlertTriangle className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 flex-shrink-0" />
+                <h4 className="font-semibold text-amber-600 dark:text-amber-400 text-xs uppercase tracking-wider">
+                  Allergy Information
+                </h4>
+              </div>
               <p className="text-amber-800/90 dark:text-amber-300/90 text-xs leading-relaxed">
                 Contains or may contain: <strong>{item.allergyWarnings.join(", ")}</strong>. Please inform your server of any allergies.
               </p>
+              {item.allergyWarnings.some(
+                (w) => w.toLowerCase().includes("almond") || w.toLowerCase().includes("nut")
+              ) && (
+                <div className="pt-2 border-t border-amber-500/20 text-xs text-amber-900/95 dark:text-amber-200/95 leading-relaxed bg-amber-500/10 p-2.5 rounded-xl">
+                  <strong>⚠️ Nut Disclaimer:</strong> Tallarín Verde is the <em>only</em> dish on our entire menu containing tree nuts (almonds in the traditional Peruvian pesto). All other items on our menu are prepared nut-free.
+                </div>
+              )}
             </div>
           ) : (
             <div className="bg-emerald-500/10 border border-emerald-500/25 rounded-2xl p-3.5 flex items-center gap-2">

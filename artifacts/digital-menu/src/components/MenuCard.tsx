@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Heart, Flame, Gift, Star, Sparkles } from "lucide-react";
+import { Heart, Flame, Gift, Star, Sparkles, AlertTriangle } from "lucide-react";
 import type { MenuItem } from "@/types/menu";
 
 interface MenuCardProps {
@@ -13,13 +13,13 @@ const TAG_COLORS: Record<string, string> = {
   "Gluten-Free": "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200/50",
   "Vegetarian": "bg-green-100 text-green-800 dark:bg-green-950/60 dark:text-green-300 border-green-200/50",
   "Vegan": "bg-lime-100 text-lime-800 dark:bg-lime-950/60 dark:text-lime-300 border-lime-200/50",
-  "Nut-Free": "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200/50",
   "Seafood": "bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200/50",
   "Alcoholic": "bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300 border-purple-200/50",
   "Non-Alcoholic": "bg-teal-100 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300 border-teal-200/50",
 };
 
 const MicrocopyIcon = ({ icon }: { icon: string }) => {
+  if (icon === "alert") return <AlertTriangle className="w-3 h-3 text-amber-600 dark:text-amber-400 flex-shrink-0" />;
   if (icon === "flame") return <Flame className="w-3 h-3 text-orange-500 flex-shrink-0" />;
   if (icon === "gift") return <Gift className="w-3 h-3 text-primary flex-shrink-0" />;
   return <Star className="w-3 h-3 text-amber-500 flex-shrink-0" />;
@@ -131,7 +131,13 @@ export default function MenuCard({ item, isFavorite, onToggleFavorite, onClick }
 
           {/* Microcopy Pill */}
           {item.microcopy && (
-            <div className="flex items-center gap-1 bg-primary/10 text-primary border border-primary/20 rounded-md px-1.5 py-0.8 text-[10px] font-medium leading-none">
+            <div
+              className={`flex items-center gap-1 border rounded-md px-1.5 py-0.8 text-[10px] font-medium leading-none ${
+                item.microcopy.icon === "alert"
+                  ? "bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/30 font-semibold"
+                  : "bg-primary/10 text-primary border border-primary/20"
+              }`}
+            >
               <MicrocopyIcon icon={item.microcopy.icon} />
               <span className="truncate">{item.microcopy.text}</span>
             </div>

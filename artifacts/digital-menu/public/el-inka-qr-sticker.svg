@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <!-- Metallic Gold Linear Gradients -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE08C" />
+      <stop offset="35%" stop-color="#E5B85C" />
+      <stop offset="70%" stop-color="#B38029" />
+      <stop offset="100%" stop-color="#F3CB6C" />
+    </linearGradient>
+
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B85C" />
+      <stop offset="50%" stop-color="#FFF3C4" />
+      <stop offset="100%" stop-color="#E5B85C" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Transparent Canvas Area (for circular die-cut sticker) -->
+  <rect width="1200" height="1200" fill="none" />
+
+  <!-- 2. Dark Circular Base (Matte Espresso Charcoal) -->
+  <circle id="Dark_Circular_Base" cx="600" cy="600" r="570" fill="#14110F" />
+
+  <!-- 3. Thick Outer Metallic Gold Rim -->
+  <circle id="Outer_Gold_Rim" cx="600" cy="600" r="554" fill="none" stroke="url(#goldGradient)" stroke-width="32" />
+
+  <!-- 4. Inner Fine Accent Ring -->
+  <circle id="Inner_Accent_Ring" cx="600" cy="600" r="515" fill="none" stroke="url(#goldGradient)" stroke-width="4" stroke-dasharray="16 8" />
+
+  <!-- 5. Center White QR Target Container -->
+  <circle id="QR_Target_Circle" cx="600" cy="600" r="270" fill="#FFFFFF" stroke="url(#goldGradient)" stroke-width="12" />
+
+  <!-- Center QR Placeholder Hint (for design preview) -->
+  <g id="QR_Hint_Icons" opacity="0.35">
+    <rect x="420" y="420" width="110" height="110" fill="#14110F" rx="16" />
+    <rect x="438" y="438" width="74" height="74" fill="#FFFFFF" rx="8" />
+    <rect x="454" y="454" width="42" height="42" fill="#14110F" rx="4" />
+
+    <rect x="670" y="420" width="110" height="110" fill="#14110F" rx="16" />
+    <rect x="688" y="438" width="74" height="74" fill="#FFFFFF" rx="8" />
+    <rect x="704" y="454" width="42" height="42" fill="#14110F" rx="4" />
+
+    <rect x="420" y="670" width="110" height="110" fill="#14110F" rx="16" />
+    <rect x="438" y="688" width="74" height="74" fill="#FFFFFF" rx="8" />
+    <rect x="454" y="704" width="42" height="42" fill="#14110F" rx="4" />
+  </g>
+
+  <!-- 6. Top Restaurant Branding -->
+  <text id="Title_EL_INKA" x="600" y="200" font-family="'DM Serif Display', Georgia, serif" font-size="70" font-weight="bold" fill="url(#goldGlow)" text-anchor="middle" letter-spacing="4">
+    EL INKA
+  </text>
+
+  <text id="Subtitle_PERUVIAN_CUISINE" x="600" y="255" font-family="'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#E5B85C" text-anchor="middle" letter-spacing="8">
+    PERUVIAN CUISINE
+  </text>
+
+  <!-- 7. Decorative Gold Star Flairs -->
+  <g id="Decorative_Stars" fill="#E5B85C">
+    <circle cx="560" cy="295" r="3" />
+    <circle cx="600" cy="295" r="4" />
+    <circle cx="640" cy="295" r="3" />
+  </g>
+
+  <!-- 8. Bottom Call to Action Text -->
+  <text id="CTA_SCAN_MENU" x="600" y="985" font-family="'DM Serif Display', Georgia, serif" font-size="44" font-weight="bold" fill="url(#goldGlow)" text-anchor="middle" letter-spacing="3">
+    SCAN FOR DIGITAL MENU
+  </text>
+
+  <text id="SubCTA_DETAILS" x="600" y="1045" font-family="'Inter', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#E5B85C" text-anchor="middle" letter-spacing="4">
+    PHOTOS • SPECIALS • RESERVATIONS
+  </text>
+</svg>
