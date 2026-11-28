@@ -2251,7 +2251,7 @@
         "title": "Maki Acevichado",
         "price": null,
         "description": "A Nikkei favorite where Peru meets Japan: sushi rolls filled with tender tilapia, crowned with a creamy, citrusy acevichado sauce inspired by leche de tigre, and finished with a touch of aji amarillo.",
-        "image": "./menu/Maki.webp",
+        "image": "./Menu/Maki.webp",
         "category": "Appetizers",
         "tags": [
             "Seafood"
@@ -2285,7 +2285,7 @@
         "title": "Leche de Dragon",
         "price": null,
         "description": "A fiery twist on our classic ceviche: succulent shrimp marinated in a bold rocoto-infused leche de tigre, balanced with red onion, cilantro, and sweet potato for a bright, spicy kick.",
-        "image": "./menu/LecheDeDragon.webp",
+        "image": "./Menu/LecheDeDragon.webp",
         "category": "Ceviches",
         "tags": [
             "Seafood",
@@ -2315,7 +2315,7 @@
         "title": "Empanada de Aji de Gallina",
         "price": null,
         "description": "Golden, oven-baked empanada with a flaky crust, generously filled with our creamy aji de gallina: shredded chicken in a velvety aji amarillo sauce, with olive and hard-boiled egg.",
-        "image": "./menu/EmpanadaPollo.webp",
+        "image": "./Menu/EmpanadaPollo.webp",
         "category": "Appetizers",
         "tags": [],
         "allergyWarnings": [
@@ -2344,7 +2344,7 @@
         "title": "Empanada de Lomo",
         "price": null,
         "description": "Flaky, golden empanada stuffed with Peruvian-style lomo saltado: tender beef strips stir-fried with red onion, tomato, and aji amarillo, with a savory soy and vinegar touch.",
-        "image": "./menu/EmpanadaLomo.webp",
+        "image": "./Menu/EmpanadaLomo.webp",
         "category": "Appetizers",
         "tags": [],
         "allergyWarnings": [
@@ -2373,7 +2373,7 @@
         "title": "Combinado",
         "price": null,
         "description": "The classic Lima street dessert duo: creamy cinnamon-scented arroz con leche served side by side with mazamorra morada, a spiced purple corn pudding with fruit. Two Peruvian traditions in one bowl.",
-        "image": "./menu/Combinado.webp",
+        "image": "./Menu/Combinado.webp",
         "category": "Desserts",
         "tags": [
             "Vegetarian",
@@ -2404,7 +2404,7 @@
         "title": "Cheesecake de Maracuya",
         "price": null,
         "description": "Silky, creamy cheesecake on a buttery cookie crust, topped with a vibrant passion fruit glaze for the perfect balance of sweet and tangy tropical flavor.",
-        "image": "./menu/CheesecakeMaracuya.webp",
+        "image": "./Menu/CheesecakeMaracuya.webp",
         "category": "Desserts",
         "tags": [
             "Vegetarian"
