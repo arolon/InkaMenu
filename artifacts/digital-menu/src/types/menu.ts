@@ -14,5 +14,6 @@ export interface MenuItem {
   allergyWarnings: string[];
   ingredients: string[];
   isWeekendSpecial: boolean;
+  enabled?: boolean;
   microcopy: Microcopy | null;
 }

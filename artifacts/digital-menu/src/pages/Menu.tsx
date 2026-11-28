@@ -13,7 +13,7 @@ import ItemModal from "@/components/ItemModal";
 import WeekendSpecials from "@/components/WeekendSpecials";
 import { useFavorites } from "@/hooks/useFavorites";
 
-const items = menuData as MenuItem[];
+const items = (menuData as MenuItem[]).filter((item) => item.enabled !== false);
 
 const FOOD_CATEGORIES = ["Appetizers", "Salads", "Soups", "Ceviches", "Entrees", "To Share", "Desserts"];
 const DRINKS_CATEGORIES = ["Drinks", "Coffee", "Tea"];

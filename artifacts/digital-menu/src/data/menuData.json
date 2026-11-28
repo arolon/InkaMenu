@@ -2245,5 +2245,188 @@
         ],
         "isWeekendSpecial": false,
         "microcopy": null
+    },
+    {
+        "id": 98,
+        "title": "Maki Acevichado",
+        "price": null,
+        "description": "A Nikkei favorite where Peru meets Japan: sushi rolls filled with tender tilapia, crowned with a creamy, citrusy acevichado sauce inspired by leche de tigre, and finished with a touch of aji amarillo.",
+        "image": "./menu/Maki.webp",
+        "category": "Appetizers",
+        "tags": [
+            "Seafood"
+        ],
+        "allergyWarnings": [
+            "Fish",
+            "Egg",
+            "Soy",
+            "Sesame",
+            "Gluten"
+        ],
+        "ingredients": [
+            "Tilapia",
+            "Sushi rice",
+            "Nori",
+            "Avocado",
+            "Acevichado sauce",
+            "Aji amarillo",
+            "Lime juice",
+            "Sesame seeds"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": true,
+        "microcopy": {
+            "icon": "star",
+            "text": "Nikkei Fusion"
+        }
+    },
+    {
+        "id": 99,
+        "title": "Leche de Dragon",
+        "price": null,
+        "description": "A fiery twist on our classic ceviche: succulent shrimp marinated in a bold rocoto-infused leche de tigre, balanced with red onion, cilantro, and sweet potato for a bright, spicy kick.",
+        "image": "./menu/LecheDeDragon.webp",
+        "category": "Ceviches",
+        "tags": [
+            "Seafood",
+            "Gluten-Free"
+        ],
+        "allergyWarnings": [
+            "Shellfish"
+        ],
+        "ingredients": [
+            "Shrimp",
+            "Rocoto pepper",
+            "Lime juice",
+            "Red onions",
+            "Cilantro",
+            "Sweet potato",
+            "Choclo"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": false,
+        "microcopy": {
+            "icon": "flame",
+            "text": "Spicy Rocoto Kick"
+        }
+    },
+    {
+        "id": 100,
+        "title": "Empanada de Aji de Gallina",
+        "price": null,
+        "description": "Golden, oven-baked empanada with a flaky crust, generously filled with our creamy aji de gallina: shredded chicken in a velvety aji amarillo sauce, with olive and hard-boiled egg.",
+        "image": "./menu/EmpanadaPollo.webp",
+        "category": "Appetizers",
+        "tags": [],
+        "allergyWarnings": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+        ],
+        "ingredients": [
+            "Baked pastry dough",
+            "Shredded chicken",
+            "Aji amarillo",
+            "Evaporated milk",
+            "Parmesan cheese",
+            "Hard-boiled egg",
+            "Botija olive"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "Freshly Baked"
+        }
+    },
+    {
+        "id": 101,
+        "title": "Empanada de Lomo",
+        "price": null,
+        "description": "Flaky, golden empanada stuffed with Peruvian-style lomo saltado: tender beef strips stir-fried with red onion, tomato, and aji amarillo, with a savory soy and vinegar touch.",
+        "image": "./menu/EmpanadaLomo.webp",
+        "category": "Appetizers",
+        "tags": [],
+        "allergyWarnings": [
+            "Gluten",
+            "Soy",
+            "Egg"
+        ],
+        "ingredients": [
+            "Baked pastry dough",
+            "Beef tenderloin",
+            "Red onions",
+            "Tomatoes",
+            "Aji amarillo",
+            "Soy sauce",
+            "Cilantro"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": true,
+        "microcopy": {
+            "icon": "star",
+            "text": "Freshly Baked"
+        }
+    },
+    {
+        "id": 102,
+        "title": "Combinado",
+        "price": null,
+        "description": "The classic Lima street dessert duo: creamy cinnamon-scented arroz con leche served side by side with mazamorra morada, a spiced purple corn pudding with fruit. Two Peruvian traditions in one bowl.",
+        "image": "./menu/Combinado.webp",
+        "category": "Desserts",
+        "tags": [
+            "Vegetarian",
+            "Gluten-Free"
+        ],
+        "allergyWarnings": [
+            "Dairy"
+        ],
+        "ingredients": [
+            "Rice",
+            "Milk",
+            "Condensed milk",
+            "Purple corn",
+            "Pineapple",
+            "Dried fruit",
+            "Cinnamon",
+            "Cloves"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": true,
+        "microcopy": {
+            "icon": "gift",
+            "text": "Two Desserts in One"
+        }
+    },
+    {
+        "id": 103,
+        "title": "Cheesecake de Maracuya",
+        "price": null,
+        "description": "Silky, creamy cheesecake on a buttery cookie crust, topped with a vibrant passion fruit glaze for the perfect balance of sweet and tangy tropical flavor.",
+        "image": "./menu/CheesecakeMaracuya.webp",
+        "category": "Desserts",
+        "tags": [
+            "Vegetarian"
+        ],
+        "allergyWarnings": [
+            "Dairy",
+            "Egg",
+            "Gluten"
+        ],
+        "ingredients": [
+            "Cream cheese",
+            "Passion fruit",
+            "Cookie crust",
+            "Butter",
+            "Eggs",
+            "Sugar"
+        ],
+        "isWeekendSpecial": true,
+        "enabled": false,
+        "microcopy": {
+            "icon": "star",
+            "text": "Tropical Favorite"
+        }
     }
 ]

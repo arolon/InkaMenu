@@ -12,6 +12,8 @@ interface WeekendSpecialsProps {
 const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
 export default function WeekendSpecials({ items, favorites, onToggleFavorite, onItemClick }: WeekendSpecialsProps) {
+  const [failedImages, setFailedImages] = useState<Set<number>>(new Set());
+
   if (items.length === 0) return null;
 
   return (
@@ -35,28 +37,35 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
       <div className="flex gap-3 px-3.5 sm:px-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-1">
         {items.map((item) => {
           const isFav = favorites.has(item.id);
-          const isPlaceholder = !item.image;
-          const imgSrc = item.image || PLACEHOLDER_IMAGE;
+          const isPlaceholder = !item.image || failedImages.has(item.id);
+          const imgSrc = isPlaceholder ? PLACEHOLDER_IMAGE : item.image;
 
           return (
             <div
               key={item.id}
               data-testid={`card-special-${item.id}`}
               onClick={() => onItemClick(item)}
-              className="snap-start flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden cursor-pointer active:scale-[0.98] transition-all duration-200 relative border border-amber-500/30 shadow-sm hover:shadow-md"
+              className="snap-start flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden cursor-pointer active:scale-[0.98] transition-all duration-200 relative border border-amber-500/30 shadow-sm hover:shadow-md flex flex-col justify-between"
               style={{
                 background: "linear-gradient(135deg, hsl(25 70% 45%), hsl(15 75% 50%))",
               }}
             >
-              <div className="relative aspect-[16/10] overflow-hidden">
+              <div className="relative aspect-[16/10] overflow-hidden bg-black/20">
                 <img
                   src={imgSrc}
                   alt={item.title}
                   loading="lazy"
+                  onError={() =>
+                    setFailedImages((prev) => {
+                      const next = new Set(prev);
+                      next.add(item.id);
+                      return next;
+                    })
+                  }
                   className={
                     isPlaceholder
                       ? "w-full h-full object-contain p-6 mix-blend-overlay opacity-90 hover:scale-105 transition-transform duration-500"
-                      : "w-full h-full object-cover mix-blend-overlay opacity-85 hover:scale-105 transition-transform duration-500"
+                      : "w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                   }
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
