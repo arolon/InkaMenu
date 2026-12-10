@@ -1,9 +1,11 @@
 import { useState } from "react";
-import { Sparkles, Heart } from "lucide-react";
+import { Sparkles, Heart, Clock } from "lucide-react";
 import type { MenuItem } from "@/types/menu";
+import { getItemAvailability } from "@/lib/availability";
 
 interface WeekendSpecialsProps {
   items: MenuItem[];
+  isWeekend: boolean;
   favorites: Set<number>;
   onToggleFavorite: (id: number) => void;
   onItemClick: (item: MenuItem) => void;
@@ -11,10 +13,23 @@ interface WeekendSpecialsProps {
 
 const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
-export default function WeekendSpecials({ items, favorites, onToggleFavorite, onItemClick }: WeekendSpecialsProps) {
+export default function WeekendSpecials({
+  items,
+  isWeekend,
+  favorites,
+  onToggleFavorite,
+  onItemClick,
+}: WeekendSpecialsProps) {
   const [failedImages, setFailedImages] = useState<Set<number>>(new Set());
 
   if (items.length === 0) return null;
+
+  const hasAvailable = items.some((item) => !getItemAvailability(item, isWeekend).isUnavailable);
+  const headerStatus = !isWeekend
+    ? "Sat & Sun Only"
+    : hasAvailable
+    ? "Available Today"
+    : "Unavailable Today";
 
   return (
     <section className="mb-5 max-w-5xl mx-auto" data-testid="section-weekend-specials">
@@ -29,8 +44,12 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
             </h2>
           </div>
         </div>
-        <span className="text-[11px] font-semibold text-primary uppercase tracking-wider">
-          Limited Availability
+        <span
+          className={`text-[11px] font-semibold uppercase tracking-wider ${
+            isWeekend && hasAvailable ? "text-primary" : "text-muted-foreground"
+          }`}
+        >
+          {headerStatus}
         </span>
       </div>
 
@@ -39,15 +58,21 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
           const isFav = favorites.has(item.id);
           const isPlaceholder = !item.image || failedImages.has(item.id);
           const imgSrc = isPlaceholder ? PLACEHOLDER_IMAGE : item.image;
+          const { isUnavailable, badgeLabel } = getItemAvailability(item, isWeekend);
 
           return (
             <div
               key={item.id}
               data-testid={`card-special-${item.id}`}
+              data-unavailable={isUnavailable ? "true" : "false"}
               onClick={() => onItemClick(item)}
-              className="snap-start flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden cursor-pointer active:scale-[0.98] transition-all duration-200 relative border border-amber-500/30 shadow-sm hover:shadow-md flex flex-col justify-between"
+              className={`snap-start flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden cursor-pointer active:scale-[0.98] transition-all duration-200 relative border shadow-sm hover:shadow-md flex flex-col justify-between ${
+                isUnavailable ? "border-zinc-700/70" : "border-amber-500/30"
+              }`}
               style={{
-                background: "linear-gradient(135deg, hsl(25 70% 45%), hsl(15 75% 50%))",
+                background: isUnavailable
+                  ? "linear-gradient(135deg, hsl(25 10% 18%), hsl(25 8% 12%))"
+                  : "linear-gradient(135deg, hsl(25 70% 45%), hsl(15 75% 50%))",
               }}
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-black/20">
@@ -62,13 +87,24 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
                       return next;
                     })
                   }
-                  className={
+                  className={`${
                     isPlaceholder
                       ? "w-full h-full object-contain p-6 mix-blend-overlay opacity-90 hover:scale-105 transition-transform duration-500"
                       : "w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  }
+                  } ${isUnavailable ? "grayscale brightness-50" : ""}`}
                 />
+                {isUnavailable && (
+                  <div className="absolute inset-0 bg-black/40 pointer-events-none" />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
+
+                {/* Unavailable Badge */}
+                {isUnavailable && badgeLabel && (
+                  <div className="absolute top-2.5 left-2.5 bg-black/75 border border-white/15 backdrop-blur-xs text-zinc-200 text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-xs flex items-center gap-1">
+                    <Clock className="w-2.5 h-2.5 text-zinc-300" />
+                    <span>{badgeLabel}</span>
+                  </div>
+                )}
 
                 {/* Favorite button */}
                 <button
@@ -90,14 +126,22 @@ export default function WeekendSpecials({ items, favorites, onToggleFavorite, on
 
                 {/* Bottom details on image */}
                 <div className="absolute bottom-0 left-0 right-0 p-3">
-                  <p className="text-white font-serif font-bold text-sm sm:text-base leading-snug truncate">
+                  <p
+                    className={`font-serif font-bold text-sm sm:text-base leading-snug truncate ${
+                      isUnavailable ? "text-zinc-200" : "text-white"
+                    }`}
+                  >
                     {item.title}
                   </p>
                 </div>
               </div>
 
-              <div className="px-3 py-2 bg-black/20 backdrop-blur-xs">
-                <p className="text-white/90 text-xs leading-relaxed line-clamp-2">
+              <div className={`px-3 py-2 backdrop-blur-xs ${isUnavailable ? "bg-black/40" : "bg-black/20"}`}>
+                <p
+                  className={`text-xs leading-relaxed line-clamp-2 ${
+                    isUnavailable ? "text-zinc-400" : "text-white/90"
+                  }`}
+                >
                   {item.description}
                 </p>
               </div>

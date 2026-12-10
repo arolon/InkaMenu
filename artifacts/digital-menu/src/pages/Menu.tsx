@@ -12,8 +12,9 @@ import MenuCard from "@/components/MenuCard";
 import ItemModal from "@/components/ItemModal";
 import WeekendSpecials from "@/components/WeekendSpecials";
 import { useFavorites } from "@/hooks/useFavorites";
+import { getItemAvailability } from "@/lib/availability";
 
-const items = (menuData as MenuItem[]).filter((item) => item.enabled !== false);
+const items = menuData as MenuItem[];
 
 const FOOD_CATEGORIES = ["Appetizers", "Salads", "Soups", "Ceviches", "Entrees", "To Share", "Desserts"];
 const DRINKS_CATEGORIES = ["Drinks", "Coffee", "Tea"];
@@ -65,7 +66,17 @@ export default function MenuPage() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const weekendSpecials = useMemo(() => items.filter((i) => i.isWeekendSpecial), []);
+  const dayOfWeek = new Date().getDay();
+  const isWeekend = dayOfWeek === 0 || dayOfWeek === 6;
+
+  const weekendSpecials = useMemo(() => {
+    const specials = items.filter((i) => i.isWeekendSpecial);
+    return [...specials].sort((a, b) => {
+      const aAvail = !getItemAvailability(a, isWeekend).isUnavailable;
+      const bAvail = !getItemAvailability(b, isWeekend).isUnavailable;
+      return Number(bAvail) - Number(aAvail);
+    });
+  }, [isWeekend]);
 
   const filteredItems = useMemo(() => {
     let filtered = items;
@@ -213,6 +224,7 @@ export default function MenuPage() {
           <div className="mt-4 mb-2">
             <WeekendSpecials
               items={weekendSpecials}
+              isWeekend={isWeekend}
               favorites={favorites}
               onToggleFavorite={toggleFavorite}
               onItemClick={setSelectedItem}
@@ -248,15 +260,20 @@ export default function MenuPage() {
 
               {/* Responsive Mobile-Optimized Grid */}
               <div className="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
-                {catItems.map((item) => (
-                  <MenuCard
-                    key={item.id}
-                    item={item}
-                    isFavorite={favorites.has(item.id)}
-                    onToggleFavorite={toggleFavorite}
-                    onClick={() => setSelectedItem(item)}
-                  />
-                ))}
+                {catItems.map((item) => {
+                  const availability = getItemAvailability(item, isWeekend);
+                  return (
+                    <MenuCard
+                      key={item.id}
+                      item={item}
+                      isFavorite={favorites.has(item.id)}
+                      isUnavailable={availability.isUnavailable}
+                      unavailableLabel={availability.badgeLabel}
+                      onToggleFavorite={toggleFavorite}
+                      onClick={() => setSelectedItem(item)}
+                    />
+                  );
+                })}
               </div>
             </section>
           );
@@ -328,12 +345,22 @@ export default function MenuPage() {
       )}
 
       {/* Mobile-Optimized Item Modal Sheet */}
-      <ItemModal
-        item={selectedItem}
-        isFavorite={selectedItem ? favorites.has(selectedItem.id) : false}
-        onToggleFavorite={toggleFavorite}
-        onClose={() => setSelectedItem(null)}
-      />
+      {(() => {
+        const selectedAvailability = selectedItem
+          ? getItemAvailability(selectedItem, isWeekend)
+          : null;
+        return (
+          <ItemModal
+            item={selectedItem}
+            isFavorite={selectedItem ? favorites.has(selectedItem.id) : false}
+            isUnavailable={selectedAvailability?.isUnavailable ?? false}
+            unavailableLabel={selectedAvailability?.badgeLabel}
+            unavailableMessage={selectedAvailability?.modalMessage}
+            onToggleFavorite={toggleFavorite}
+            onClose={() => setSelectedItem(null)}
+          />
+        );
+      })()}
     </div>
   );
 }

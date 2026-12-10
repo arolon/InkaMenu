@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
-import { X, Heart, Flame, Gift, Star, AlertTriangle, CheckCircle2, Sparkles } from "lucide-react";
+import { X, Heart, Flame, Gift, Star, AlertTriangle, CheckCircle2, Sparkles, Clock } from "lucide-react";
 import type { MenuItem } from "@/types/menu";
 
 interface ItemModalProps {
   item: MenuItem | null;
   isFavorite: boolean;
+  isUnavailable?: boolean;
+  unavailableLabel?: string | null;
+  unavailableMessage?: string | null;
   onToggleFavorite: (id: number) => void;
   onClose: () => void;
 }
@@ -20,7 +23,15 @@ const TAG_COLORS: Record<string, string> = {
 
 const PLACEHOLDER_IMAGE = "./InkaLogo.png";
 
-export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose }: ItemModalProps) {
+export default function ItemModal({
+  item,
+  isFavorite,
+  isUnavailable = false,
+  unavailableLabel,
+  unavailableMessage,
+  onToggleFavorite,
+  onClose,
+}: ItemModalProps) {
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
@@ -67,8 +78,12 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
             src={imgSrc}
             alt={item.title}
             onError={() => setImgError(true)}
-            className={isPlaceholder ? "w-full h-full object-contain drop-shadow-sm" : "w-full h-full object-cover"}
+            className={`${isPlaceholder ? "w-full h-full object-contain drop-shadow-sm" : "w-full h-full object-cover"} ${isUnavailable ? "grayscale brightness-60" : ""}`}
           />
+
+          {isUnavailable && (
+            <div className="absolute inset-0 bg-black/30 pointer-events-none" />
+          )}
 
           {/* Gradients */}
           {!isPlaceholder && (
@@ -78,12 +93,19 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
             </>
           )}
 
-          {/* Weekend Special Badge */}
-          {item.isWeekendSpecial && (
-            <div className="absolute top-3 left-3 bg-gradient-to-r from-amber-600 to-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Weekend Special</span>
+          {/* Unavailable or Weekend Special Badge */}
+          {isUnavailable ? (
+            <div className="absolute top-3 left-3 bg-black/75 border border-white/15 backdrop-blur-xs text-zinc-100 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md flex items-center gap-1.5">
+              <Clock className="w-3.5 h-3.5 text-zinc-300" />
+              <span>{unavailableLabel || "Unavailable"}</span>
             </div>
+          ) : (
+            item.isWeekendSpecial && (
+              <div className="absolute top-3 left-3 bg-gradient-to-r from-amber-600 to-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-md flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>Weekend Special</span>
+              </div>
+            )
           )}
 
           {/* Close Button */}
@@ -138,6 +160,14 @@ export default function ItemModal({ item, isFavorite, onToggleFavorite, onClose 
                   {tag}
                 </span>
               ))}
+            </div>
+          )}
+
+          {/* Unavailability Banner */}
+          {isUnavailable && unavailableMessage && (
+            <div className="flex items-start gap-2.5 bg-zinc-900 text-zinc-100 dark:bg-zinc-950 border border-zinc-700/80 rounded-xl px-3.5 py-2.5">
+              <Clock className="w-4 h-4 text-zinc-300 flex-shrink-0 mt-0.5" />
+              <p className="text-xs leading-relaxed text-zinc-200">{unavailableMessage}</p>
             </div>
           )}
 
